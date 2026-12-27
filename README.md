@@ -1,2 +1,3 @@
-# FFR-Walkthrough-100%
-Final Fantasy Resonance Walkthrough 100%
+# FF Resonance 100% guide
+
+**[Open the guide](https://johanntin.github.io/FFR-Walkthrough-100percent/)**
