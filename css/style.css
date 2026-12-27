@@ -1,0 +1,440 @@
+:root {
+  color-scheme: light;
+  --bg: #fff;
+  --ink: #222;
+  --dim: #5e5e5e;
+  --rule: #d6d6d6;
+  --th: #efefef;
+  --bar: #161616;
+  --barink: #f5f5f5;
+  --btn: #333;
+  --gold: #f3cb62;
+  --red: #c4281c;
+  --blue: #1372ad;
+  --pink: #b3246f;
+  --h: calc(100vh - 52px);
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #1e1e1e;
+  --ink: #e2e2e2;
+  --dim: #a8a8a8;
+  --rule: #404040;
+  --th: #2e2e2e;
+  --red: #ff7a6b;
+  --blue: #6cc3f5;
+  --pink: #ff9fcb;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #1e1e1e;
+    --ink: #e2e2e2;
+    --dim: #a8a8a8;
+    --rule: #404040;
+    --th: #2e2e2e;
+    --red: #ff7a6b;
+    --blue: #6cc3f5;
+    --pink: #ff9fcb;
+  }
+}
+@supports (height: 100dvh) {
+  :root {
+    --h: calc(100dvh - 52px);
+  }
+}
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font:
+    16px/1.45 Arial,
+    Helvetica,
+    "Liberation Sans",
+    sans-serif;
+}
+header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  height: 52px;
+  background: var(--bar);
+  display: flex;
+  gap: 8px;
+  padding: 4px 8px;
+}
+button,
+select {
+  height: 44px;
+  font:
+    bold 15px Arial,
+    Helvetica,
+    sans-serif;
+  color: var(--barink);
+  background: transparent;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+  touch-action: manipulation;
+  padding: 0 10px;
+}
+button:disabled {
+  color: #8a8a8a;
+  cursor: default;
+}
+select {
+  flex: 1 1 120px;
+  font-size: 16px;
+  padding: 0 24px 0 8px;
+  text-overflow: ellipsis;
+  appearance: none;
+  -webkit-appearance: none;
+  border-radius: 8px;
+  background: var(--btn)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23f5f5f5' stroke-width='2'/%3E%3C/svg%3E")
+    no-repeat right 8px center;
+}
+#prev,
+#next {
+  display: none;
+}
+/* one strip of buttons, the open page is the white one */
+#tabs {
+  display: grid;
+  grid-auto-flow: column;
+  flex: none;
+  background: var(--btn);
+  border-radius: 8px;
+}
+#tabs button {
+  border: 3px solid transparent;
+  border-radius: 8px;
+  background-clip: padding-box;
+}
+#tabs button[aria-current] {
+  background-color: var(--barink);
+  color: var(--bar);
+}
+main[hidden] {
+  display: none;
+}
+/* one page per area: the map fills the first screen, then Notes, Gear and Boss */
+.map {
+  background: #161616;
+  height: min(calc(100vw * var(--r)), var(--h));
+}
+.map,
+.p {
+  scroll-margin-top: 52px;
+}
+.p {
+  padding: 18px max(14px, calc((100vw - 620px) / 2)) 22px;
+}
+.p + .p {
+  border-top: 1px solid var(--rule);
+}
+/* tall enough that its button can bring it to the top */
+.p:last-child {
+  min-height: var(--h);
+}
+.on {
+  display: block;
+  width: 100%;
+  max-width: 68ch;
+  margin-top: 20px;
+  background: var(--th);
+  color: var(--ink);
+  border-radius: 8px;
+}
+h2 {
+  font-size: 22px;
+  line-height: 1.2;
+  margin: 0 0 10px;
+}
+h3 {
+  font-size: 17px;
+  margin: 18px 0 6px;
+}
+p,
+ul {
+  margin: 0 0 8px;
+  max-width: 68ch;
+}
+ul {
+  padding: 0;
+  list-style: none;
+}
+/* data-n is the stop's number on the map */
+li {
+  position: relative;
+  padding-left: 40px;
+  margin-bottom: 6px;
+}
+li::before {
+  content: "";
+  position: absolute;
+  left: 9px;
+  top: 0.6em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--dim);
+}
+.n,
+li[data-n]::before {
+  box-sizing: border-box;
+  display: inline-block;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 5px;
+  border-radius: 11px;
+  background: var(--gold);
+  color: #161616;
+  font: bold 14px/22px Arial, Helvetica, sans-serif;
+  text-align: center;
+}
+li[data-n]::before {
+  content: attr(data-n);
+  left: 0;
+  top: 0;
+  width: auto;
+}
+table {
+  border-collapse: collapse;
+  margin: 0 0 12px;
+}
+th,
+td {
+  border-bottom: 1px solid var(--rule);
+  padding: 5px 16px 5px 0;
+  text-align: left;
+  vertical-align: top;
+}
+th {
+  color: var(--dim);
+}
+.say,
+.arms,
+.plan {
+  width: 100%;
+  max-width: 68ch;
+}
+.arms td:first-child,
+.arms th:first-child,
+.say td:first-child {
+  padding-left: 8px;
+}
+.say td:last-child {
+  white-space: nowrap;
+  padding-right: 8px;
+}
+.say b {
+  display: block;
+}
+.best {
+  background: var(--th);
+}
+.say .best td:last-child,
+.arms .best td:first-child {
+  font-weight: bold;
+}
+.plan th {
+  color: var(--ink);
+}
+.plan td {
+  padding-right: 0;
+}
+dl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin: 0 0 12px;
+}
+dt {
+  font-size: 14px;
+  color: var(--dim);
+}
+dd {
+  margin: 0;
+  font-weight: bold;
+}
+/* what each character wears: one block per person, new things in bold */
+.kit {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px 22px;
+  margin: 0 0 14px;
+}
+.kit h3 {
+  margin: 0 0 4px;
+}
+.kit dl {
+  display: grid;
+  grid-template-columns: 60px minmax(0, 1fr);
+  gap: 4px 8px;
+  margin: 0;
+}
+.kit dt {
+  line-height: 1.6;
+}
+.kit dd {
+  font-weight: normal;
+}
+a {
+  color: var(--blue);
+}
+.r {
+  color: var(--red);
+  font-weight: bold;
+}
+.b1 {
+  color: var(--blue);
+  font-weight: bold;
+}
+.k {
+  color: var(--pink);
+  font-weight: bold;
+}
+svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: manipulation;
+}
+svg .a,
+svg .b {
+  stroke: #161616;
+  stroke-linejoin: round;
+  paint-order: stroke;
+}
+svg .a {
+  font-size: 25px;
+  font-weight: bold;
+  fill: #fff;
+  stroke-width: 7px;
+}
+svg .b {
+  font-size: 21px;
+  fill: #d6d2bc;
+  stroke-width: 5px;
+}
+svg .n {
+  font: bold 20px Arial, Helvetica, sans-serif;
+  fill: #161616;
+}
+svg .no {
+  fill: #f3cb62;
+}
+.pin {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.gone .a {
+  fill: #ff9fcb;
+}
+.done .a {
+  opacity: 0.55;
+}
+.done .ic {
+  opacity: 0.4;
+}
+:focus-visible {
+  outline: 3px solid #5b9bf0;
+  outline-offset: -3px;
+}
+@media (max-width: 699px) {
+  header {
+    gap: 4px;
+    padding: 4px;
+  }
+  select {
+    padding: 0 18px 0 8px;
+    background-position: right 5px center;
+  }
+  #tabs button {
+    font-size: 14px;
+    padding: 0 5px;
+  }
+  .town svg .a {
+    font-size: 28px;
+  }
+  .town svg .b {
+    font-size: 24px;
+  }
+}
+/* phone held sideways: keep the map big enough to read */
+@media (max-height: 480px) {
+  .map {
+    height: min(calc(100vw * var(--r)), 560px);
+  }
+}
+@media (min-width: 700px) {
+  /* previous, area and next sit together as one control */
+  header {
+    gap: 1px;
+    padding: 4px 14px;
+  }
+  select {
+    flex: 0 1 280px;
+    border-radius: 0;
+  }
+  #prev,
+  #next {
+    display: block;
+    background: var(--btn);
+    width: 48px;
+    font-size: 28px;
+    line-height: 1;
+    padding: 0 0 4px;
+  }
+  #prev {
+    border-radius: 8px 0 0 8px;
+  }
+  #next {
+    border-radius: 0 8px 8px 0;
+  }
+  #tabs {
+    margin-left: 14px;
+    grid-auto-columns: 76px;
+  }
+  #tabs button {
+    font-size: 16px;
+  }
+}
+/* iPad held sideways: the map stays in view on the right while the text scrolls, so no Map button */
+@media (min-width: 900px) and (min-height: 560px) and (orientation: landscape) {
+  main:not([hidden], .ref) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) min(calc(var(--h) / var(--r)), 64vw);
+  }
+  .map {
+    grid-column: 2;
+    grid-row: 1 / span 3;
+    position: sticky;
+    top: 52px;
+    align-self: start;
+    height: var(--h);
+  }
+  main:not(.ref) .p {
+    grid-column: 1;
+    padding: 18px 18px 22px;
+  }
+  #tabs button:first-child {
+    display: none;
+  }
+}

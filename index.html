@@ -1,0 +1,2178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>FF Resonance 100% guide</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="FFR guide" />
+    <meta name="theme-color" content="#161616" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute; width: 0; height: 0" aria-hidden="true">
+      <defs>
+        <pattern id="tile" width="26" height="26" patternUnits="userSpaceOnUse">
+          <path d="M0 0H26M0 0V26" stroke="#000" stroke-opacity=".13" stroke-width="2" fill="none" />
+        </pattern>
+        <pattern id="step" width="12" height="12" patternUnits="userSpaceOnUse">
+          <path d="M0 1H12" stroke="#000" stroke-opacity=".36" stroke-width="4" />
+        </pattern>
+      </defs>
+    </svg>
+    <header>
+      <button id="prev" aria-label="Previous area">&lsaquo;</button>
+      <select id="area" aria-label="Area">
+        <optgroup label="Chapter 1">
+          <option value="earth-shrine" data-k="earth">Earth Shrine</option>
+          <option value="mitra" data-k="mitra">Mitra</option>
+          <option value="road" data-k="road">Road to Grandshelt</option>
+          <option value="castle" data-k="castle">Grandshelt Castle</option>
+          <option value="grandshelt">Grandshelt</option>
+          <option value="desert">Kol and the desert</option>
+          <option value="kol">Village of Kol</option>
+          <option value="grandport">Grandport Harbor</option>
+          <option value="island">Felicitas Island</option>
+          <option value="felicitas">Felicitas</option>
+          <option value="kolobos">Kolobos Ruins</option>
+          <option value="siren">Siren's Tower</option>
+        </optgroup>
+        <optgroup label="Look up">
+          <option value="weapons">Gear and Visions</option>
+          <option value="shards">Tablet Shards</option>
+          <option value="tips">Tips and tricks</option>
+        </optgroup>
+      </select>
+      <button id="next" aria-label="Next area">&rsaquo;</button>
+      <nav id="tabs" aria-label="Sections">
+        <button>Map</button>
+        <button>Notes</button>
+        <button>Gear</button>
+        <button>Boss</button>
+      </nav>
+    </header>
+
+    <main data-v="earth-shrine" style="--r: 1.53">
+      <div class="map" data-o="shrine"></div>
+      <section class="p" data-t="Notes">
+        <h2>Notes</h2>
+        <p>
+          Recommended level 3. No Tablet Shards here. <span class="r">Red</span> is the main route,
+          <span class="b1">blue</span> is a side trip. Tap a chest to tick it off.
+        </p>
+        <h3>Dialogue choice</h3>
+        <p>
+          Lasswell asks how to approach the shrine. The bonus is permanent, and Rain works best as a tank, so
+          take Stamina.
+        </p>
+        <table class="say">
+          <tr class="best">
+            <td><b>Pick this</b> "We're only here to check that everything is in order"</td>
+            <td>Stamina +3</td>
+          </tr>
+          <tr>
+            <td>"I'll take point"</td>
+            <td>Strength +3</td>
+          </tr>
+          <tr>
+            <td>"Cohesion is key"</td>
+            <td>Spirit +3</td>
+          </tr>
+        </table>
+        <h3>Chests</h3>
+        <ul>
+          <li data-n="2">Keep the Ether for a pot in Siren's Tower.</li>
+          <li data-n="4">
+            The path to the Nodachi runs under the stairs and the camera hides it. From the junction below the
+            start hall go north, then right.
+          </li>
+          <li data-n="6-8">At the last long staircase, go right through the tunnel first.</li>
+          <li>
+            None of the chests are missable. Dream of an Idealist brings you back later in Chapter 1 for a banner
+            just west of the entrance save point.
+          </li>
+        </ul>
+      </section>
+      <section class="p" data-t="Gear">
+        <h2>Gear and enemies</h2>
+        <div class="kit">
+          <div>
+            <h3>Rain</h3>
+            <dl>
+              <dt>Weapon</dt>
+              <dd>Crimson Saber</dd>
+              <dt>Extra</dt>
+              <dd><b>Bulletproof Vest</b> <span class="n">7</span></dd>
+              <dt>Use</dt>
+              <dd>Fire, 5 MP</dd>
+            </dl>
+          </div>
+          <div>
+            <h3>Lasswell</h3>
+            <dl>
+              <dt>Weapon</dt>
+              <dd><b>Nodachi</b> <span class="n">4</span></dd>
+              <dt>Use</dt>
+              <dd>Dawn Frost, 5 MP. Both Flame Scrolls</dd>
+            </dl>
+          </div>
+        </div>
+        <h3>Why this works</h3>
+        <ul>
+          <li>The Nodachi is the best katana you get for free this early. It also has the most magic attack.</li>
+          <li>The Bulletproof Vest goes on Rain, since he takes the hits.</li>
+        </ul>
+        <h3>Enemies</h3>
+        <table>
+          <tr>
+            <th>Enemy</th>
+            <th>Lv.</th>
+            <th>Weak to</th>
+          </tr>
+          <tr>
+            <td>Ivy</td>
+            <td>1</td>
+            <td>Fire, Wind</td>
+          </tr>
+          <tr>
+            <td>Steel Bat</td>
+            <td>1</td>
+            <td>Ice, Wind</td>
+          </tr>
+          <tr>
+            <td>Dire Rat</td>
+            <td>2</td>
+            <td>Ice</td>
+          </tr>
+          <tr>
+            <td>Mandragora</td>
+            <td>3</td>
+            <td>Fire</td>
+          </tr>
+        </table>
+        <p>
+          At the entrance, the left soldier heals you for free. The right one sells Potions (100), Tents (300)
+          and three Smoke Bombs (300) until you finish the shrine.
+        </p>
+        <p>
+          The ring around the mini-map turns red right before a random battle. Characters who finish a battle
+          unhurt get extra EXP.
+        </p>
+      </section>
+      <section class="p" data-t="Boss">
+        <h2>Boss: Belmodar</h2>
+        <dl>
+          <div><dt>Weak to</dt><dd>Fire, Dark</dd></div>
+          <div><dt>Resists</dt><dd>Lightning</dd></div>
+          <div><dt>Level</dt><dd>4</dd></div>
+          <div><dt>HP</dt><dd>2,000</dd></div>
+          <div><dt>Drops</dt><dd>Phoenix Down</dd></div>
+        </dl>
+        <table class="plan">
+          <tr>
+            <th>Rain</th>
+            <td>Fire every turn.</td>
+          </tr>
+          <tr>
+            <th>Lasswell</th>
+            <td>Flame Scroll in rounds one and two, then Dawn Frost. Heal him first, he goes down faster.</td>
+          </tr>
+          <tr>
+            <th>Stagger</th>
+            <td>
+              Around round two. The gauge is 145, Fire takes off 51 and Dawn Frost 25 to 30. It loses its turn
+              and you both get a bonus action. Fire goes from about 82 damage to 129, and Rain's normal attack
+              does around 175.
+            </td>
+          </tr>
+          <tr>
+            <th>Red glow</th>
+            <td>
+              With a "!", it's about to hit the whole party. Stagger it before that, or have both characters
+              Defend.
+            </td>
+          </tr>
+        </table>
+        <p>
+          You don't need a Tent. The save point outside the boss room can teleport you to the entrance, so get
+          healed there and teleport back.
+        </p>
+        <p>If you're under level 3, about six random battles is enough.</p>
+      </section>
+    </main>
+
+    <main data-v="mitra" class="town" style="--r: 0.875">
+      <div class="map" data-o="mitra"></div>
+      <section class="p" data-t="Notes">
+        <h2>Notes</h2>
+        <ul>
+          <li data-n="2">The Tent is on the staff side of the inn. Go around the back and use the half-hidden door.</li>
+          <li data-n="3, 6">These are in back yards. Walk through the house and out the other door.</li>
+          <li data-n="5">
+            The 200 Gil is in the drawers between the beds in Rain's house. The inner door in that room leads
+            to your first two Visions.
+          </li>
+          <li>You can come back to town later if you miss something.</li>
+        </ul>
+      </section>
+      <section class="p" data-t="Gear">
+        <h2>Gear and Visions</h2>
+        <div class="kit">
+          <div>
+            <h3>Rain</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd><b>Leah</b></dd>
+              <dt>Weapon</dt>
+              <dd><b>Bronze Sword</b>, 350</dd>
+              <dt>Armor</dt>
+              <dd><b>Bronze Chestplate</b>, 300</dd>
+              <dt>Extra</dt>
+              <dd>Bulletproof Vest</dd>
+              <dt>Use</dt>
+              <dd>Cure, Shell, Banish</dd>
+            </dl>
+          </div>
+          <div>
+            <h3>Lasswell</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd><b>Tronn</b></dd>
+              <dt>Weapon</dt>
+              <dd>Nodachi</dd>
+              <dt>Armor</dt>
+              <dd><b>Bronze Chestplate</b>, 300</dd>
+              <dt>Extra</dt>
+              <dd>None yet</dd>
+              <dt>Use</dt>
+              <dd>Fire, Blizzard, Thunder</dd>
+            </dl>
+          </div>
+        </div>
+        <h3>Why this works</h3>
+        <ul>
+          <li>Tronn gives 30% more stagger power, and Lasswell can now hit three weaknesses. He staggers, Rain finishes.</li>
+          <li>Leah on Rain is only until Fina joins. He is hard to kill, so your healer stays alive.</li>
+          <li>First goal is mastery rank 1 for both, 10 points. Leah gives First Aid, Tronn gives MP back when you stagger.</li>
+        </ul>
+        <h3>Good to know</h3>
+        <p>
+          Buy the two chestplates first if you're short on Gil. Skip the Uchigatana, which has 3 more physical
+          attack than the Nodachi but 3 less magic attack. Skip Phoenix Downs and Antidote Herbs too, since
+          you find plenty.
+        </p>
+        <p>
+          Visions go on under Equipment &amp; Abilities. Stats gained from a Vision stay when you swap it out,
+          but learned bonuses cost AP to keep equipped.
+        </p>
+        <p>
+          There are no stat choices in Mitra or the castle, so answer the Visions however you like. The next
+          one that matters is Fina's, after Siren's Tower.
+        </p>
+      </section>
+    </main>
+
+    <main data-v="road" style="--r: 1.05">
+      <div class="map" data-o="road"></div>
+      <section class="p" data-t="Notes">
+        <h2>Notes</h2>
+        <ul>
+          <li data-n="1">Antidote Herbs are under the rope bridge. Get them before you cross.</li>
+          <li>Behind the mountain, the left road goes to the city. The right one ends at a cliff.</li>
+          <li data-n="4">The Mist Potion is on a raised cliff path near there. Its spot on the map is approximate.</li>
+          <li data-n="7">Idaten's Shoes (Speed +5), south of the city.</li>
+          <li>Try to be level 5 before you go in.</li>
+        </ul>
+      </section>
+      <section class="p" data-t="Gear">
+        <h2>Gear</h2>
+        <div class="kit">
+          <div>
+            <h3>Rain</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd>Leah</dd>
+              <dt>Weapon</dt>
+              <dd>Bronze Sword</dd>
+              <dt>Armor</dt>
+              <dd>Bronze Chestplate</dd>
+              <dt>Extra</dt>
+              <dd>Bulletproof Vest</dd>
+            </dl>
+          </div>
+          <div>
+            <h3>Lasswell</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd>Tronn</dd>
+              <dt>Weapon</dt>
+              <dd>Nodachi</dd>
+              <dt>Armor</dt>
+              <dd>Bronze Chestplate</dd>
+              <dt>Extra</dt>
+              <dd><b>Idaten's Shoes</b> <span class="n">7</span></dd>
+            </dl>
+          </div>
+        </div>
+        <h3>Why this works</h3>
+        <ul>
+          <li>Speed +5 lets Lasswell act sooner, so he can stagger earlier.</li>
+          <li>Use the battles here to reach mastery rank 1.</li>
+        </ul>
+      </section>
+    </main>
+
+    <main data-v="castle" style="--r: 1.62">
+      <div class="map" data-o="castle"></div>
+      <section class="p" data-t="Notes">
+        <h2>Notes</h2>
+        <p>
+          Recommended level 5. Start in the courtyard at the bottom of the map. Get 1 to 11 before you open
+          the throne room, because the castle closes until Chapter 4. Items in
+          <span class="k">pink !</span> can't be picked up later.
+        </p>
+        <ul>
+          <li data-n="1, 2">
+            These are on side paths next to the steps. Save and heal here, because the door shuts behind
+            you.
+          </li>
+          <li>
+            The top of the west stairs looks like a dead end, but you can follow the right side onto the
+            gallery.
+          </li>
+          <li data-n="6">
+            Win the fight in the second lounge and a save point appears. Get the Antidote Herbs from there,
+            then come back for the ladder.
+          </li>
+          <li data-n="10">
+            For the Black Garb, walk through the gap in the wall next to the knight statue. It's best on
+            Lasswell.
+          </li>
+          <li data-n="12">You fight Umbra after the throne room. You're meant to lose, so don't use any items.</li>
+          <li>
+            The vault opens in Chapter 4. It has the Hoodwink Garb, two Mist Hi-Potions and a Mist Turbo
+            Ether.
+          </li>
+        </ul>
+      </section>
+      <section class="p" data-t="Gear">
+        <h2>Gear and enemies</h2>
+        <div class="kit">
+          <div>
+            <h3>Rain</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd>Leah</dd>
+              <dt>Weapon</dt>
+              <dd>Bronze Sword</dd>
+              <dt>Armor</dt>
+              <dd>Bronze Chestplate</dd>
+              <dt>Extra</dt>
+              <dd>Bulletproof Vest</dd>
+            </dl>
+          </div>
+          <div>
+            <h3>Lasswell</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd>Tronn</dd>
+              <dt>Weapon</dt>
+              <dd>Nodachi</dd>
+              <dt>Armor</dt>
+              <dd>Bronze Chestplate, <b>Black Garb</b> <span class="n">10</span> after the boss</dd>
+              <dt>Extra</dt>
+              <dd>Idaten's Shoes</dd>
+            </dl>
+          </div>
+        </div>
+        <h3>Why this works</h3>
+        <ul>
+          <li>Banish from Leah is Light and Dawn Frost is Ice. The boss is weak to both.</li>
+          <li>Black Garb and Idaten's Shoes together are Speed +13 for Lasswell. Keep that pair until you find something better.</li>
+          <li>Next goal is mastery rank 3, 95 points. Tronn then fills the Limit Burst when you stagger.</li>
+        </ul>
+        <h3>Enemies</h3>
+        <table>
+          <tr>
+            <th>Enemy</th>
+            <th>Lv.</th>
+            <th>Weak to</th>
+          </tr>
+          <tr>
+            <td>Skeleton</td>
+            <td>4</td>
+            <td>Fire, Light</td>
+          </tr>
+          <tr>
+            <td>Fire Wisp</td>
+            <td>4</td>
+            <td>Ice, Water</td>
+          </tr>
+          <tr>
+            <td>Dark Skeleton</td>
+            <td>5</td>
+            <td>Fire, Light</td>
+          </tr>
+          <tr>
+            <td>Wraith Soldier</td>
+            <td>5</td>
+            <td>Fire, Light</td>
+          </tr>
+          <tr>
+            <td>Soul</td>
+            <td>5</td>
+            <td>Fire (resists Ice)</td>
+          </tr>
+          <tr>
+            <td>Sergeant</td>
+            <td>6</td>
+            <td>Fire, Light</td>
+          </tr>
+        </table>
+        <h3>After the castle</h3>
+        <p>
+          Grandshelt opens up as a normal town. The first Tablet Shard is north-west of the shops. Take the
+          side quest Dream of an Idealist on your way out, since it gets Rain the Flamberge. Fina joins when
+          you leave the city, and Leah should go to her.
+        </p>
+      </section>
+      <section class="p" data-t="Boss">
+        <h2>Boss: Hell's Rider</h2>
+        <dl>
+          <div><dt>Weak to</dt><dd>Ice, Light</dd></div>
+          <div><dt>Level</dt><dd>6</dd></div>
+          <div><dt>HP</dt><dd>4,000</dd></div>
+          <div><dt>Drops</dt><dd>Mist Potion</dd></div>
+        </dl>
+        <p>
+          He has 2,400 HP on Casual and 6,400 on Expert. He comes with 3 Dark Skeletons, 500 HP each, weak to
+          Fire and Light.
+        </p>
+        <table class="plan">
+          <tr>
+            <th>Rain</th>
+            <td>Banish on the Rider, or Cure when someone gets low.</td>
+          </tr>
+          <tr>
+            <th>Lasswell</th>
+            <td>
+              Dawn Frost on the Rider every turn. The gauge is 200 and each hit takes off 117 with Tronn, so he
+              staggers in round two. Without Tronn it's 90, so add Rain's Tackle (35).
+            </td>
+          </tr>
+          <tr>
+            <th>Skeletons</th>
+            <td>
+              A Phoenix Down kills one outright. You'll have 12 if you picked everything up. Use two early.
+              Leave the last skeleton until the Rider is nearly dead. Once he's alone he uses Silver Lance,
+              which does about twice the damage of his other attacks.
+            </td>
+          </tr>
+          <tr>
+            <th>Poison</th>
+            <td>His gas attack can hit everyone. Use the Antidote Herbs, since Leah doesn't have Esuna yet.</td>
+          </tr>
+          <tr>
+            <th>Potions</th>
+            <td>Don't use them on him. They heal him.</td>
+          </tr>
+        </table>
+      </section>
+    </main>
+    <main data-v="grandshelt" class="town" style="--r: 0.988">
+      <div class="map" data-o="gran"></div>
+      <section class="p" data-t="Notes">
+        <h2>Notes</h2>
+        <p>
+          The story takes you here after the castle fight. The dialogue choice in the scene doesn't change anything.
+          Go down the stairs to the shops and pick everything up before you head west. This map is a sketch, so distances and some spots are not exact.
+        </p>
+        <ul>
+          <li data-n="1">
+            Your first Tablet Shard. It's by the foot of the steps in front of the inn. If you don't see it,
+            look by the crates behind the equipment shop.
+          </li>
+          <li data-n="2">
+            Walk around behind the building north of the shops. Climb the small ladder and use the far door.
+          </li>
+          <li data-n="3">Talk to the old man in the house between the shops.</li>
+          <li data-n="4">In the house to the right of the shops.</li>
+          <li data-n="5">Go up the north-east stairs and talk to the woman.</li>
+          <li data-n="6">The chest is hidden behind her, right at the back.</li>
+          <li data-n="8">
+            Fina joins when you leave town. The exit is probably past the plaza. If not, try the south side.
+          </li>
+        </ul>
+        <h3>Sub quest: Dream of an Idealist</h3>
+        <ul>
+          <li data-n="7">
+            Take it from the soldier in the west plaza. It gets Rain the Flamberge. The next step is in Kol,
+            and all the steps are in the <a href="#kol">Kol</a> notes.
+          </li>
+        </ul>
+      </section>
+      <section class="p" data-t="Gear">
+        <h2>Gear and shops</h2>
+        <div class="kit">
+          <div>
+            <h3>Rain</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd>Leah until Fina joins, then none</dd>
+              <dt>Weapon</dt>
+              <dd>Bronze Sword</dd>
+              <dt>Armor</dt>
+              <dd>Bronze Chestplate</dd>
+              <dt>Extra</dt>
+              <dd>Bulletproof Vest</dd>
+            </dl>
+          </div>
+          <div>
+            <h3>Lasswell</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd>Tronn</dd>
+              <dt>Weapon</dt>
+              <dd>Nodachi</dd>
+              <dt>Armor</dt>
+              <dd>Black Garb</dd>
+              <dt>Extra</dt>
+              <dd>Idaten's Shoes</dd>
+            </dl>
+          </div>
+          <div>
+            <h3>Fina</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd><b>Leah</b></dd>
+              <dt>Weapon</dt>
+              <dd>Her own bow</dd>
+              <dt>Armor</dt>
+              <dd>Her Leather Robe</dd>
+            </dl>
+          </div>
+        </div>
+        <h3>Why this works</h3>
+        <ul>
+          <li>Give Leah to Fina as soon as she joins. Leah makes healing 30% stronger, and healing is Fina's job.</li>
+          <li>Rain is without a Vision for a few minutes. His next one is right outside Kol.</li>
+          <li>Save your Gil for Grandport. The shops there have much better armor.</li>
+        </ul>
+        <h3>Shops</h3>
+        <table>
+          <tr>
+            <th>Item</th>
+            <th>Price</th>
+          </tr>
+          <tr>
+            <td>Potion</td>
+            <td>100</td>
+          </tr>
+          <tr>
+            <td>Antidote Herb</td>
+            <td>100</td>
+          </tr>
+          <tr>
+            <td>Phoenix Down</td>
+            <td>200</td>
+          </tr>
+          <tr>
+            <td>Tent</td>
+            <td>300</td>
+          </tr>
+          <tr>
+            <td>Smoke Bomb (3 only)</td>
+            <td>300</td>
+          </tr>
+          <tr>
+            <td>Bronze Sword</td>
+            <td>350</td>
+          </tr>
+          <tr>
+            <td>Bronze Chestplate</td>
+            <td>300</td>
+          </tr>
+          <tr>
+            <td>Wind Scroll I</td>
+            <td>1,000</td>
+          </tr>
+        </table>
+        <p>
+          The Wind Scroll is probably at the Capital Market. It's good against the Marauder, an optional boss
+          later in the chapter. Skip the Uchigatana.
+        </p>
+      </section>
+    </main>
+
+    <main data-v="desert" style="--r: 1.289">
+      <div class="map" data-o="desert"></div>
+      <section class="p" data-t="Notes">
+        <h2>Notes</h2>
+        <p>
+          You cross the desert twice, first on foot and then on a chocobo. Pick up 1 and 2, then go to Kol. The
+          rest can wait until you can ride. This map is a sketch, so distances and some spots are not exact.
+        </p>
+        <h3>On foot, before Kol</h3>
+        <ul>
+          <li data-n="1">Just west of the rope bridge.</li>
+          <li data-n="2">
+            A sanctum with a Vision Crystal. It asks three questions. Any answer gets you the Vision.
+          </li>
+          <li>Sleep at the inn in Kol, then beat the Poison Flora for Dream of an Idealist. See Boss below.</li>
+        </ul>
+        <h3>With the chocobo, before Grandport</h3>
+        <ul>
+          <li data-n="3">Fina's bow. Go east from the Kol exit, out onto the peninsula.</li>
+          <li data-n="4, 5">On the south-west beach. The Ether is under the suspension bridge, the Potions are over it.</li>
+          <li>Stay on the chocobo at the sand whirlpool and nothing happens.</li>
+          <li>Listen to the Active Time Chat on the way south-west.</li>
+        </ul>
+        <h3>North of Grandport</h3>
+        <ul>
+          <li>
+            Walk up to Siren's Tower and Marauder Cave. After that you can Fast Travel to them. You can't go into
+            the tower yet.
+          </li>
+          <li data-n="6">In the Cavern of Swords, by a stalagmite at the end of the path.</li>
+          <li data-n="7">Cloud's sanctum. The questions don't matter here either.</li>
+          <li data-n="8, 9">Both are up on the cliffs, one in the north-west and one in the north-east.</li>
+          <li>For the story, take the stone bridge in the south-east to Felicitas Island.</li>
+        </ul>
+        <h3>End of the chapter</h3>
+        <ul>
+          <li data-n="10">Marauder, an optional fight in Marauder Cave.</li>
+          <li data-n="11">Antlion, an optional fight. Step into the whirlpool on foot.</li>
+          <li>Do both after Siren's Tower, before you talk to the captain at the ship.</li>
+        </ul>
+        <h3>Oblivion Palace</h3>
+        <p>
+          Give your Tablet Shards to the Enigmatic Princess. Chapter 1 has 12, so you can get these four rewards.
+          Go once more before you leave with the ship.
+        </p>
+        <table class="plan">
+          <tr>
+            <th>3 shards</th>
+            <td>Vitality Charm (HP +120)</td>
+          </tr>
+          <tr>
+            <th>6 shards</th>
+            <td>Earrings</td>
+          </tr>
+          <tr>
+            <th>9 shards</th>
+            <td>Magicite Shard</td>
+          </tr>
+          <tr>
+            <th>12 shards</th>
+            <td>Stagger Ring (stagger power +10%)</td>
+          </tr>
+        </table>
+      </section>
+      <section class="p" data-t="Gear">
+        <h2>Gear and enemies</h2>
+        <div class="kit">
+          <div>
+            <h3>Rain</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd><b>Warrior of Light</b> <span class="n">2</span></dd>
+              <dt>Weapon</dt>
+              <dd>Bronze Sword, <b>Flamberge</b> after Kol</dd>
+              <dt>Armor</dt>
+              <dd>Bronze Chestplate</dd>
+              <dt>Extra</dt>
+              <dd>Bulletproof Vest</dd>
+              <dt>Learn</dt>
+              <dd>Multi-Cover, 95 points</dd>
+            </dl>
+          </div>
+          <div>
+            <h3>Lasswell</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd>Tronn, then <b>Cloud</b> <span class="n">7</span></dd>
+              <dt>Weapon</dt>
+              <dd>Nodachi</dd>
+              <dt>Armor</dt>
+              <dd>Black Garb</dd>
+              <dt>Extra</dt>
+              <dd>Idaten's Shoes</dd>
+              <dt>Learn</dt>
+              <dd>Rank 1 of Cloud, 10 points</dd>
+            </dl>
+          </div>
+          <div>
+            <h3>Fina</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd>Leah</dd>
+              <dt>Weapon</dt>
+              <dd>Her own bow, <b>Floral Arc</b> <span class="n">3</span> after Kol</dd>
+              <dt>Armor</dt>
+              <dd>Leather Robe</dd>
+              <dt>Learn</dt>
+              <dd>Rank 3 of Leah, 95 points</dd>
+            </dl>
+          </div>
+        </div>
+        <h3>Why this works</h3>
+        <ul>
+          <li>The Warrior of Light makes Rain hard to kill. At rank 3 he learns Multi-Cover and takes the hits for everyone.</li>
+          <li>Cloud gives Lasswell more critical hits. At rank 1 each one gives back some MP.</li>
+          <li>The Floral Arc has less attack than the shop bows but the most Sanctity (32). Sanctity makes her healing and Light attacks stronger.</li>
+          <li>Keep Tronn for bosses weak to Ice or Fire. Use Cloud for everything else.</li>
+        </ul>
+        <h3>Enemies</h3>
+        <ul>
+          <li>Run from the Dhorme Chimera when you first come here. It's level 16 with 6,075 HP. When you're stronger, use Water on it. Poison, Slow and Paralysis work too.</li>
+          <li>You also meet Crawlers, Scorpions, Wild Rats, Human Traps and Desert Sahagins. Use Libra to see what they're weak to.</li>
+          <li>Aqua Elementals show up near Grandport.</li>
+        </ul>
+      </section>
+      <section class="p" data-t="Boss">
+        <h2>Boss: optional fights</h2>
+        <h3>Poison Flora (quest)</h3>
+        <dl>
+          <div><dt>Weak to</dt><dd>Fire, Wind</dd></div>
+          <div><dt>Level</dt><dd>7</dd></div>
+          <div><dt>HP</dt><dd>1,200</dd></div>
+          <div><dt>Drops</dt><dd>Dew of Reprieve</dd></div>
+        </dl>
+        <table class="plan">
+          <tr>
+            <th>When</th>
+            <td>On the morning in Kol, once Scott sends you. It's north-east of the village.</td>
+          </tr>
+          <tr>
+            <th>Rain</th>
+            <td>Attack, or Cure if someone is low.</td>
+          </tr>
+          <tr>
+            <th>Lasswell</th>
+            <td>Fire from Tronn every turn. Flame Scrolls work too.</td>
+          </tr>
+          <tr>
+            <th>Fina</th>
+            <td>Heal with Cure.</td>
+          </tr>
+          <tr>
+            <th>After</th>
+            <td>Take the Dew of Reprieve to Scott for the Flamberge and 500 Gil.</td>
+          </tr>
+        </table>
+        <h3>Marauder <span class="n">10</span></h3>
+        <dl>
+          <div><dt>Weak to</dt><dd>Wind</dd></div>
+          <div><dt>Immune to</dt><dd>Poison, Confuse, Petrify, Charm</dd></div>
+          <div><dt>Level</dt><dd>15</dd></div>
+          <div><dt>HP</dt><dd>30,000</dd></div>
+          <div><dt>Reward</dt><dd>Magicite Shard, Turbo Ether</dd></div>
+        </dl>
+        <table class="plan">
+          <tr>
+            <th>Before</th>
+            <td>
+              Bring a Unicorn Horn for paralysis. The Capital Market in Grandshelt probably sells Wind Scroll I for
+              1,000 Gil. The cave is one room with no chests.
+            </td>
+          </tr>
+          <tr>
+            <th>Rain</th>
+            <td>Protect from the Warrior of Light. Keep it up, because every attack here is physical.</td>
+          </tr>
+          <tr>
+            <th>Lasswell</th>
+            <td>Wind Scrolls if you have them. If not, your strongest attack.</td>
+          </tr>
+          <tr>
+            <th>Fina</th>
+            <td>Heal everyone after Thwack. It hits the whole party several times.</td>
+          </tr>
+          <tr>
+            <th>Watch out</th>
+            <td>Body Slam can paralyze. Bravery makes its attacks stronger.</td>
+          </tr>
+          <tr>
+            <th>Too hard?</th>
+            <td>You can run away and come back later.</td>
+          </tr>
+        </table>
+        <h3>Antlion <span class="n">11</span></h3>
+        <dl>
+          <div><dt>Weak to</dt><dd>Water</dd></div>
+          <div><dt>Level</dt><dd>20</dd></div>
+          <div><dt>HP</dt><dd>20,000</dd></div>
+          <div><dt>Gauge</dt><dd>550</dd></div>
+          <div><dt>Drops</dt><dd>Mist Potion</dd></div>
+        </dl>
+        <p>It has 12,000 HP on Casual and 32,000 on Expert. Get off the chocobo and walk into the whirlpool to start.</p>
+        <table class="plan">
+          <tr>
+            <th>Rain</th>
+            <td>Protectga helps a lot. The Warrior of Light has it after the first awakening.</td>
+          </tr>
+          <tr>
+            <th>Lasswell</th>
+            <td>
+              The Water Scrolls <span class="n">8</span> are the safe choice. Water Surge from Cloud works too, but it
+              may count as physical and get you hit back.
+            </td>
+          </tr>
+          <tr>
+            <th>Fina</th>
+            <td>Heal. If she wears Terra, she can use Water.</td>
+          </tr>
+          <tr>
+            <th>Watch out</th>
+            <td>It hits back when you use physical attacks. Sandstorm can blind, so bring Eye Drops.</td>
+          </tr>
+        </table>
+      </section>
+    </main>
+
+    <main data-v="kol" class="town" style="--r: 0.947">
+      <div class="map" data-o="kol"></div>
+      <section class="p" data-t="Notes">
+        <h2>Notes</h2>
+        <p>
+          Sleep at the inn first. The story doesn't go on until you do. The next morning, finish Dream of an
+          Idealist before you get the chocobo. This map is a sketch, so distances and some spots are not exact.
+        </p>
+        <ul>
+          <li data-n="1">The bed is free. A few scenes play.</li>
+          <li data-n="2">In the house next to the chocobo stable.</li>
+          <li data-n="3">In the west house.</li>
+          <li data-n="4">In the south-west pond, on the left side by the rocks.</li>
+          <li data-n="6">Talk to the Chocobo Stablehand last. You get a chocobo to ride in the desert for free.</li>
+        </ul>
+        <h3>Sub quest: Dream of an Idealist</h3>
+        <table class="plan">
+          <tr>
+            <th>1</th>
+            <td>Talk to the soldier in the west plaza of <a href="#grandshelt">Grandshelt</a>.</td>
+          </tr>
+          <tr>
+            <th>2</th>
+            <td>Talk to Scott <span class="n">5</span> on the west side of Kol.</td>
+          </tr>
+          <tr>
+            <th>3</th>
+            <td>
+              Fast Travel to the <a href="#earth-shrine">Earth Shrine</a>. Check the glowing spot by the save
+              point at the entrance.
+            </td>
+          </tr>
+          <tr>
+            <th>4</th>
+            <td>Go back to Scott.</td>
+          </tr>
+          <tr>
+            <th>5</th>
+            <td>
+              Beat the Poison Flora on the world map, north-east of Kol. It's weak to Fire and Wind and drops
+              the Dew of Reprieve.
+            </td>
+          </tr>
+          <tr>
+            <th>6</th>
+            <td>Bring the Dew of Reprieve to Scott.</td>
+          </tr>
+          <tr>
+            <th>Reward</th>
+            <td>Flamberge and 500 Gil. The Flamberge is Rain's best sword in Chapter 1.</td>
+          </tr>
+        </table>
+      </section>
+      <section class="p" data-t="Gear">
+        <h2>Gear and enemies</h2>
+        <div class="kit">
+          <div>
+            <h3>Rain</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd>Warrior of Light</dd>
+              <dt>Weapon</dt>
+              <dd><b>Flamberge</b>, sub quest</dd>
+              <dt>Armor</dt>
+              <dd>Bronze Chestplate</dd>
+              <dt>Extra</dt>
+              <dd>Bulletproof Vest</dd>
+            </dl>
+          </div>
+          <div>
+            <h3>Lasswell</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd>Tronn</dd>
+              <dt>Weapon</dt>
+              <dd>Nodachi</dd>
+              <dt>Armor</dt>
+              <dd>Black Garb</dd>
+              <dt>Extra</dt>
+              <dd>Idaten's Shoes</dd>
+            </dl>
+          </div>
+          <div>
+            <h3>Fina</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd>Leah</dd>
+              <dt>Weapon</dt>
+              <dd>Her own bow, then the Floral Arc</dd>
+              <dt>Armor</dt>
+              <dd>Leather Robe</dd>
+            </dl>
+          </div>
+        </div>
+        <h3>Why this works</h3>
+        <ul>
+          <li>The Flamberge has 41 attack and HP +140, and it's free. Nothing you can buy in Chapter 1 beats it, so don't spend Gil on swords again.</li>
+          <li>More HP fits the Warrior of Light, because Rain takes the hits.</li>
+        </ul>
+        <h3>Shops</h3>
+        <table>
+          <tr>
+            <th>Item</th>
+            <th>Price</th>
+          </tr>
+          <tr>
+            <td>Potion</td>
+            <td>100</td>
+          </tr>
+          <tr>
+            <td>Mist Potion</td>
+            <td>500</td>
+          </tr>
+          <tr>
+            <td>Antidote Herb</td>
+            <td>100</td>
+          </tr>
+          <tr>
+            <td>Eye Drops</td>
+            <td>200</td>
+          </tr>
+          <tr>
+            <td>Tent</td>
+            <td>300</td>
+          </tr>
+          <tr>
+            <td>Smoke Bomb (3 only)</td>
+            <td>300</td>
+          </tr>
+        </table>
+        <h3>Enemies</h3>
+        <table>
+          <tr>
+            <th>Enemy</th>
+            <th>Lv.</th>
+            <th>Weak to</th>
+          </tr>
+          <tr>
+            <td>Poison Flora (sub quest)</td>
+            <td>7</td>
+            <td>Fire, Wind</td>
+          </tr>
+        </table>
+      </section>
+    </main>
+
+<main data-v="grandport" class="town" style="--r: 0.950">
+  <div class="map" data-o="port"></div>
+  <section class="p" data-t="Notes">
+    <h2>Notes</h2>
+    <p>You come here three times in Chapter 1. Get 1 to 4 on the first visit. The people, 5 to 8, are for later. This map is a sketch, so distances and some spots are not exact.</p>
+    <h3>First visit</h3>
+    <ul>
+      <li>Cross the bridge to the west when you arrive. The shops are up the stairs.</li>
+      <li data-n="1">Left of the stairs to the weapon and armor shop, at the top left corner of the big tree.</li>
+      <li data-n="2">In the north-west corner, behind a house.</li>
+      <li data-n="3">Along the canal, north of the south pier.</li>
+      <li data-n="4">On the south pier, by the three barrels.</li>
+      <li>Someone in the east tells you about an Esper. You can't do anything with that yet.</li>
+    </ul>
+    <h3>After Kolobos Ruins</h3>
+    <p>Do this sub quest first, The Weight of Mercy.</p>
+    <table class="plan">
+      <tr>
+        <th>1</th>
+        <td>Talk to the soldier <span class="n">5</span> in the north-west.</td>
+      </tr>
+      <tr>
+        <th>2</th>
+        <td>Go to Felicitas and talk to Rolan in the north-west house.</td>
+      </tr>
+      <tr>
+        <th>3</th>
+        <td>Come back to the soldier.</td>
+      </tr>
+      <tr>
+        <th>4</th>
+        <td>Go to the marked spot in the first room of Kolobos Ruins. There's a fight.</td>
+      </tr>
+      <tr>
+        <th>5</th>
+        <td>Return to Rolan.</td>
+      </tr>
+      <tr>
+        <th>Reward</th>
+        <td>Iwakirimaru and 500 Gil</td>
+      </tr>
+    </table>
+    <ul>
+      <li data-n="8">Then talk to the captain by the ship. The scene opens Siren's Tower.</li>
+    </ul>
+    <h3>After Siren's Tower</h3>
+    <ul>
+      <li>
+        A scene plays just west of the entrance. It teaches you Awakening and gives you a Magicite Shard. The
+        first awakening of a Vision costs one shard.
+      </li>
+    </ul>
+    <p>Then do the sub quest Rear Support, Ahoy!</p>
+    <table class="plan">
+      <tr>
+        <th>1</th>
+        <td>Talk to Zile <span class="n">6</span>, a sailor in the west.</td>
+      </tr>
+      <tr>
+        <th>2</th>
+        <td>Talk to the chocobo coachman <span class="n">7</span> in the east.</td>
+      </tr>
+      <tr>
+        <th>3</th>
+        <td>Beat 4 Human Traps on the world map near Grandport.</td>
+      </tr>
+      <tr>
+        <th>4</th>
+        <td>Go back to the coachman.</td>
+      </tr>
+      <tr>
+        <th>Reward</th>
+        <td>Magicite Shard and 500 Gil</td>
+      </tr>
+    </table>
+    <h3>Before you talk to the captain</h3>
+    <p>Talking to the captain <span class="n">8</span> now ends Chapter 1. Do these first.</p>
+    <ul>
+      <li><b>Marauder</b>, in Marauder Cave. Level 15, weak to Wind. Gives a Magicite Shard and a Turbo Ether.</li>
+      <li><b>Antlion</b>, in the desert whirlpool. Get off the chocobo to fight it. Level 20, weak to Water.</li>
+      <li>
+        <b>Oblivion Palace</b>, with all 12 Tablet Shards. The last two rewards are a Magicite Shard for 9 and a
+        Stagger Ring for 12.
+      </li>
+    </ul>
+  </section>
+  <section class="p" data-t="Gear">
+    <h2>Gear and shops</h2>
+    <div class="kit">
+          <div>
+            <h3>Rain</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd>Warrior of Light</dd>
+              <dt>Weapon</dt>
+              <dd>Flamberge</dd>
+              <dt>Armor</dt>
+              <dd><b>Surcoat</b>, 980</dd>
+              <dt>Extra</dt>
+              <dd>Bulletproof Vest</dd>
+            </dl>
+          </div>
+          <div>
+            <h3>Lasswell</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd>Cloud, Tronn for some bosses</dd>
+              <dt>Weapon</dt>
+              <dd>Nodachi, <b>Iwakirimaru</b> after Kolobos</dd>
+              <dt>Armor</dt>
+              <dd>Black Garb</dd>
+              <dt>Extra</dt>
+              <dd>Idaten's Shoes</dd>
+            </dl>
+          </div>
+          <div>
+            <h3>Fina</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd>Leah</dd>
+              <dt>Weapon</dt>
+              <dd>Floral Arc</dd>
+              <dt>Armor</dt>
+              <dd><b>Spirit Veil</b>, 750</dd>
+              <dt>Extra</dt>
+              <dd><b>Vitality Charm</b> from the Oblivion Palace, <b>Mage's Glasses</b>, 800</dd>
+            </dl>
+          </div>
+        </div>
+        <h3>Why this works</h3>
+        <ul>
+          <li>Buy the Surcoat first, then the Spirit Veil. Rain's defense goes from 24 to 42, Fina's from 23 to 32.</li>
+          <li>Skip the Claymore. The Flamberge is better.</li>
+          <li>Skip the Kogarasumaru too. The Iwakirimaru is better and you get it for free after Kolobos Ruins.</li>
+          <li>Skip the Crescent Bow while Fina mostly heals. It has more attack but less Sanctity, so she heals less.</li>
+          <li>Everyone can wear two extras. Buy the glasses last, when you have the Gil. They give Fina MP +15.</li>
+        </ul>
+    <h3>Shops</h3>
+    <table>
+      <tr>
+        <th>Item</th>
+        <th>Price</th>
+      </tr>
+      <tr>
+        <td>Surcoat</td>
+        <td>980</td>
+      </tr>
+      <tr>
+        <td>Spirit Veil</td>
+        <td>750</td>
+      </tr>
+      <tr>
+        <td>Cotton Robe</td>
+        <td>1,000</td>
+      </tr>
+      <tr>
+        <td>Monk's Prayer Beads</td>
+        <td>1,500</td>
+      </tr>
+      <tr>
+        <td>Mage's Glasses</td>
+        <td>800</td>
+      </tr>
+      <tr>
+        <td>Idaten's Shoes</td>
+        <td>600</td>
+      </tr>
+      <tr>
+        <td>Mist Potion</td>
+        <td>500</td>
+      </tr>
+      <tr>
+        <td>Smoke Bomb (3 only)</td>
+        <td>300</td>
+      </tr>
+    </table>
+  </section>
+</main>
+
+    <main data-v="island" style="--r: 1.132">
+      <div class="map" data-o="island"></div>
+      <section class="p" data-t="Notes">
+        <h2>Notes</h2>
+        <p>
+          You come in over the stone bridge in the north-west. Go to Felicitas first. A scene there sends you to
+          Kolobos Ruins <span class="n">6</span>. This map is a sketch, so distances and some spots are not exact.
+        </p>
+        <ul>
+          <li>Three Goblins stop you on the way to town. You have to fight them.</li>
+          <li data-n="1">In the north-east corner. Follow the beach.</li>
+          <li data-n="2">South of town, cross the small stone bridge by the waterfall pool. Go west between the mountains.</li>
+          <li data-n="3">On the west side, in the north part.</li>
+          <li data-n="4">Terra's sanctum, at the far end of the south-west. Any answer gets you the Vision.</li>
+          <li data-n="5">Among the trees near the ruins.</li>
+        </ul>
+        <h3>The way to the ruins</h3>
+        <ul>
+          <li>Don't follow the objective marker. It leads you to the wrong side of the gorge.</li>
+          <li>From the small stone bridge, take the dirt track south to the signpost above the beach.</li>
+          <li>Go east along the beach, then north between the crystal mountains, then east into the hollow.</li>
+          <li data-n="6">Recommended level 7. Level 8 or 9 is better.</li>
+        </ul>
+        <h3>Secrets Unearthed</h3>
+        <table class="plan">
+          <tr>
+            <th>1</th>
+            <td>Talk to Chloe in Felicitas, left of the item shop counter.</td>
+          </tr>
+          <tr>
+            <th>2</th>
+            <td>Collect the three samples, the green sparkles on the map. The south-east one is just west of the ruins.</td>
+          </tr>
+          <tr>
+            <th>3</th>
+            <td>Go back to Chloe.</td>
+          </tr>
+          <tr>
+            <th>Reward</th>
+            <td>Magicite Shard and Monk's Prayer Beads (stops Charm)</td>
+          </tr>
+        </table>
+      </section>
+      <section class="p" data-t="Gear">
+        <h2>Gear and enemies</h2>
+        <div class="kit">
+          <div>
+            <h3>Rain</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd>Warrior of Light</dd>
+              <dt>Weapon</dt>
+              <dd>Flamberge</dd>
+              <dt>Armor</dt>
+              <dd>Surcoat</dd>
+              <dt>Extra</dt>
+              <dd>Bulletproof Vest</dd>
+            </dl>
+          </div>
+          <div>
+            <h3>Lasswell</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd>Cloud</dd>
+              <dt>Weapon</dt>
+              <dd>Nodachi</dd>
+              <dt>Armor</dt>
+              <dd>Black Garb</dd>
+              <dt>Extra</dt>
+              <dd>Idaten's Shoes</dd>
+            </dl>
+          </div>
+          <div>
+            <h3>Fina</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd>Leah, or <b>Terra</b> <span class="n">4</span> in easy fights</dd>
+              <dt>Weapon</dt>
+              <dd>Floral Arc</dd>
+              <dt>Armor</dt>
+              <dd>Spirit Veil</dd>
+              <dt>Extra</dt>
+              <dd>Vitality Charm, Mage's Glasses</dd>
+            </dl>
+          </div>
+        </div>
+        <h3>Why this works</h3>
+        <ul>
+          <li>Terra gives 30% more magic attack and fits Fina's magic. But then nobody has Leah, so change back before a boss.</li>
+          <li>With Terra, Fina can use Blizzard on Poison Toads and Fire on Alraunes.</li>
+          <li>Terra's rank 3, 95 points, is Magic Boost. It doubles a spell's damage for more MP.</li>
+        </ul>
+        <h3>Enemies</h3>
+        <table>
+          <tr>
+            <th>Enemy</th>
+            <th>Lv.</th>
+            <th>Weak to</th>
+          </tr>
+          <tr>
+            <td>Poison Toad</td>
+            <td>6</td>
+            <td>Ice, Lightning</td>
+          </tr>
+          <tr>
+            <td>Alraune</td>
+            <td>6</td>
+            <td>Fire</td>
+          </tr>
+          <tr>
+            <td>Ghoul</td>
+            <td>7</td>
+            <td>Fire, Light</td>
+          </tr>
+        </table>
+        <ul>
+          <li>Poison Toads come in threes and poison you. Bring Antidote Herbs.</li>
+          <li>Alraunes can blind you. Cutpurses steal Gil.</li>
+          <li>You also meet Goblins, Hornets, Shadows and Skuldiers.</li>
+        </ul>
+      </section>
+    </main>
+
+<main data-v="felicitas" class="town" style="--r: 0.963">
+  <div class="map" data-o="feli"></div>
+  <section class="p" data-t="Notes">
+    <h2>Notes</h2>
+    <p>
+      A scene plays when you walk in and sends you to Kolobos Ruins. Talk to Chloe before you go, because her
+      quest is out on the island. This map is a sketch, so distances and some spots are not exact.
+    </p>
+    <ul>
+      <li data-n="2">This Tablet Shard is close to the item shop's door, on the right.</li>
+      <li data-n="3">Walk around to the back of the inn.</li>
+      <li data-n="4, 5">
+        Cross the wooden bridge behind the inn and climb the ladder. The Tablet Shard is to the left, the Tent is
+        the other way.
+      </li>
+      <li data-n="6">The Ice Scrolls are hidden behind the ladder at the back of the weapon shop.</li>
+      <li data-n="7">Climb that same ladder and go into the house.</li>
+      <li data-n="8">
+        Rolan has nothing for you yet. You need this house later for The Weight of Mercy, which starts in
+        Grandport.
+      </li>
+      <li>
+        A researcher in town gives you a Mist Potion. She isn't on the map, so talk to the people here. Do it
+        before you go to Siren's Tower.
+      </li>
+      <li>The inn costs 100 Gil. The save point is inside.</li>
+    </ul>
+    <h3>Secrets Unearthed</h3>
+    <table class="plan">
+      <tr>
+        <th>1</th>
+        <td>Talk to Chloe <span class="n">1</span>, left of the item shop counter.</td>
+      </tr>
+      <tr>
+        <th>2</th>
+        <td>
+          Pick up three core samples on the island. The spots are marked: north-east, south-west and south-east of
+          town. One is just west of Kolobos Ruins.
+        </td>
+      </tr>
+      <tr>
+        <th>3</th>
+        <td>Bring them back to Chloe.</td>
+      </tr>
+      <tr>
+        <th>Reward</th>
+        <td>Magicite Shard and Monk's Prayer Beads, which stop Charm.</td>
+      </tr>
+    </table>
+  </section>
+  <section class="p" data-t="Gear">
+    <h2>Gear and shops</h2>
+    <div class="kit">
+          <div>
+            <h3>Rain</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd>Warrior of Light</dd>
+              <dt>Weapon</dt>
+              <dd>Flamberge</dd>
+              <dt>Armor</dt>
+              <dd>Surcoat</dd>
+              <dt>Extra</dt>
+              <dd>Bulletproof Vest</dd>
+            </dl>
+          </div>
+          <div>
+            <h3>Lasswell</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd>Cloud</dd>
+              <dt>Weapon</dt>
+              <dd>Nodachi, or <b>Dodanuki</b>, 700</dd>
+              <dt>Armor</dt>
+              <dd>Black Garb</dd>
+              <dt>Extra</dt>
+              <dd>Idaten's Shoes</dd>
+            </dl>
+          </div>
+          <div>
+            <h3>Fina</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd>Leah</dd>
+              <dt>Weapon</dt>
+              <dd>Floral Arc</dd>
+              <dt>Armor</dt>
+              <dd>Spirit Veil</dd>
+              <dt>Extra</dt>
+              <dd>Vitality Charm, Mage's Glasses</dd>
+            </dl>
+          </div>
+        </div>
+        <h3>Why this works</h3>
+        <ul>
+          <li>Buy the Dodanuki only if you have Gil left over. A better katana comes for free after Kolobos Ruins.</li>
+          <li>Skip the Longsword and the Shortbow. You already have better. Lasswell keeps the Black Garb instead of a Knight's Jacket, for the Speed.</li>
+          <li>Chloe gives you Monk's Prayer Beads. Keep them for Siren.</li>
+        </ul>
+    <h3>Shops</h3>
+    <table>
+      <tr>
+        <th>Item</th>
+        <th>Price</th>
+      </tr>
+      <tr>
+        <td>Dodanuki</td>
+        <td>700</td>
+      </tr>
+      <tr>
+        <td>Knight's Jacket</td>
+        <td>750</td>
+      </tr>
+      <tr>
+        <td>Mage's Glasses</td>
+        <td>800</td>
+      </tr>
+      <tr>
+        <td>Star Pendant</td>
+        <td>1,000</td>
+      </tr>
+      <tr>
+        <td>Unicorn Horn</td>
+        <td>500</td>
+      </tr>
+      <tr>
+        <td>Mist Potion</td>
+        <td>500</td>
+      </tr>
+      <tr>
+        <td>Smoke Bomb (3 only)</td>
+        <td>300</td>
+      </tr>
+      <tr>
+        <td>Tent</td>
+        <td>300</td>
+      </tr>
+    </table>
+  </section>
+</main>
+
+    <main data-v="kolobos" style="--r: 1.325">
+      <div class="map" data-o="kolobos"></div>
+      <section class="p" data-t="Notes">
+        <h2>Notes</h2>
+        <p>Recommended level 7, but 8 or 9 is better. Bring Potions and a Tent for the boss.</p>
+        <ul>
+          <li>Three Wraith Soldiers attack in the entrance hall. The save point is right after them.</li>
+          <li data-n="1">The stairs down are half hidden, in the north-west corner of the hall.</li>
+          <li>Two Ghouls and a Ghost stop you on the walkway after the room with the fallen column.</li>
+          <li data-n="2">Look behind the green tanks at the foot of the long stairs. Get it before you step on the bridge.</li>
+          <li>The metal bridge breaks and drops you into the basement. Four Enhanced Wraith Soldiers are waiting there.</li>
+          <li data-n="3">This chest is hidden in the north-west of the basement. Get it, then take the ladder at the north end.</li>
+          <li data-n="4">Behind the fallen column at the top of the ladder.</li>
+          <li data-n="6">On the ledge to the east at the end of the long corridor. The save point is down the stairs to the west.</li>
+          <li data-n="7">The fight starts as soon as you enter the lab. Save and use the Tent first.</li>
+          <li>You come back to the first room later for the sub quest The Weight of Mercy. It starts in Grandport.</li>
+        </ul>
+      </section>
+      <section class="p" data-t="Gear">
+        <h2>Gear and enemies</h2>
+        <div class="kit">
+          <div>
+            <h3>Rain</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd>Warrior of Light</dd>
+              <dt>Weapon</dt>
+              <dd>Flamberge</dd>
+              <dt>Armor</dt>
+              <dd>Surcoat</dd>
+              <dt>Extra</dt>
+              <dd>Bulletproof Vest</dd>
+              <dt>Use</dt>
+              <dd>Cure, Protect</dd>
+            </dl>
+          </div>
+          <div>
+            <h3>Lasswell</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd><b>Tronn</b>, change back from Cloud</dd>
+              <dt>Weapon</dt>
+              <dd>Nodachi or Dodanuki</dd>
+              <dt>Armor</dt>
+              <dd>Black Garb</dd>
+              <dt>Extra</dt>
+              <dd>Idaten's Shoes</dd>
+              <dt>Use</dt>
+              <dd>Fire, Blizzard, Dawn Frost</dd>
+            </dl>
+          </div>
+          <div>
+            <h3>Fina</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd>Leah</dd>
+              <dt>Weapon</dt>
+              <dd>Floral Arc</dd>
+              <dt>Armor</dt>
+              <dd>Spirit Veil</dd>
+              <dt>Extra</dt>
+              <dd>Vitality Charm, Mage's Glasses</dd>
+              <dt>Use</dt>
+              <dd>Shining Arrow, Banish, Cure</dd>
+            </dl>
+          </div>
+        </div>
+        <h3>Why this works</h3>
+        <ul>
+          <li>Nearly everything here is weak to Light, and most of it to Fire as well. Fina has the Light, Lasswell has the Fire.</li>
+          <li>Tronn is for the boss. Round one is weak to Ice, and he gives 30% more stagger power.</li>
+          <li>You can leave the Prickly Straitjacket off. MP +50 is nice, but Speed -8 undoes Lasswell's gear.</li>
+        </ul>
+        <h3>Enemies</h3>
+        <table>
+          <tr>
+            <th>Enemy</th>
+            <th>Lv.</th>
+            <th>Weak to</th>
+          </tr>
+          <tr>
+            <td>Wraith Soldier</td>
+            <td>5</td>
+            <td>Fire, Light</td>
+          </tr>
+          <tr>
+            <td>Enhanced Wraith Soldier</td>
+            <td>9</td>
+            <td>Fire, Light</td>
+          </tr>
+          <tr>
+            <td>Ghoul</td>
+            <td>7</td>
+            <td>Fire, Light</td>
+          </tr>
+          <tr>
+            <td>Ghost</td>
+            <td>7</td>
+            <td>Ice, Light</td>
+          </tr>
+          <tr>
+            <td>Poplium</td>
+            <td>8</td>
+            <td>Water, Light</td>
+          </tr>
+        </table>
+        <p>Popliums can poison and blind you.</p>
+      </section>
+      <section class="p" data-t="Boss">
+        <h2>Boss: The Hunger</h2>
+        <dl>
+          <div><dt>Weak to</dt><dd>Ice, then Light</dd></div>
+          <div><dt>Level</dt><dd>9, then 10</dd></div>
+          <div><dt>HP</dt><dd>2,500, then 7,000</dd></div>
+          <div><dt>Drops</dt><dd>Potion x2</dd></div>
+        </dl>
+        <p>
+          There are two rounds. The first has 1,500 HP on Casual and 4,000 on Expert. In the second, two
+          Enhanced Wraith Soldiers join in.
+        </p>
+        <table class="plan">
+          <tr>
+            <th>Rain</th>
+            <td>Keep the others alive with Cure and Protect from the Warrior of Light.</td>
+          </tr>
+          <tr>
+            <th>Lasswell</th>
+            <td>
+              Tronn's Blizzard and Dawn Frost in round one, to stagger it with Ice. Save his Limit
+              Burst, Null Moon, for round two. It makes the boss easier to stagger for 3 turns.
+            </td>
+          </tr>
+          <tr>
+            <th>Fina</th>
+            <td>Heal when it's needed. In round two use Shining Arrow, and Banish from Leah.</td>
+          </tr>
+          <tr>
+            <th>Red glow</th>
+            <td>A big attack is coming next turn. Heal up before it lands.</td>
+          </tr>
+          <tr>
+            <th>Gravity</th>
+            <td>Halves one person's HP. Heal that person next.</td>
+          </tr>
+          <tr>
+            <th>If you lose</th>
+            <td>Retry starts again at round one, and the items you used stay used.</td>
+          </tr>
+        </table>
+      </section>
+    </main>
+
+    <main data-v="siren" style="--r: 1.456">
+      <div class="map" data-o="siren"></div>
+      <section class="p" data-t="Notes">
+        <h2>Notes</h2>
+        <p>
+          Recommended level 11, but 12 to 14 is better. Bring one Ether for the Citrine Pot. Items in
+          <span class="k">pink !</span> can't be picked up later.
+        </p>
+        <ul>
+          <li>Fast Travel doesn't work in here, but the two save points can teleport you to each other.</li>
+          <li data-n="1, 2">Go up the left stairs in the fountain hall, then along to the right. The shard is by the torch.</li>
+          <li data-n="3">At the fork with the square block, take the west stairs up to the balcony.</li>
+          <li data-n="4">
+            The Citrine Pot is level 15 and can't be hurt. Give it one Ether and you win. You get lots of
+            Mastery Points and, if you're lucky, an Elixir. It only works once, and no shop in Chapter 1 sells
+            Ethers.
+          </li>
+          <li data-n="6">Go down from the small room to the second floor. Put the beads on before Siren.</li>
+          <li data-n="8">
+            Open the Genji Gloves chest and Gilgamesh turns up. He is level 11 with 6,000 HP and no weakness.
+            The fight ends by itself, and he keeps the gloves.
+          </li>
+          <li data-n="9">Down the short steps of the raised block, off the outer walkway.</li>
+          <li data-n="10">In the window alcove at the far end of the walkway.</li>
+          <li data-n="11">Take the lift east of the save point down. It's Lasswell's best sword so far, so get it before Siren.</li>
+          <li data-n="12">Save first, then step into the green light.</li>
+        </ul>
+      </section>
+      <section class="p" data-t="Gear">
+        <h2>Gear and enemies</h2>
+        <div class="kit">
+          <div>
+            <h3>Rain</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd>Warrior of Light</dd>
+              <dt>Weapon</dt>
+              <dd>Flamberge</dd>
+              <dt>Armor</dt>
+              <dd>Surcoat</dd>
+              <dt>Extra</dt>
+              <dd><b>Monk's Prayer Beads</b> from Chloe, Bulletproof Vest</dd>
+              <dt>Use</dt>
+              <dd>Thunder Blade, Protect</dd>
+            </dl>
+          </div>
+          <div>
+            <h3>Lasswell</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd>Cloud</dd>
+              <dt>Weapon</dt>
+              <dd>Iwakirimaru, then <b>Sakura-Fubuki</b> <span class="n">11</span></dd>
+              <dt>Armor</dt>
+              <dd>Black Garb</dd>
+              <dt>Extra</dt>
+              <dd><b>Monk's Prayer Beads</b> <span class="n">6</span>, Idaten's Shoes</dd>
+              <dt>Use</dt>
+              <dd>Thunder Surge</dd>
+            </dl>
+          </div>
+          <div>
+            <h3>Fina</h3>
+            <dl>
+              <dt>Vision</dt>
+              <dd>Leah</dd>
+              <dt>Weapon</dt>
+              <dd>Floral Arc</dd>
+              <dt>Armor</dt>
+              <dd>Spirit Veil</dd>
+              <dt>Extra</dt>
+              <dd>Vitality Charm, Mage's Glasses</dd>
+              <dt>Use</dt>
+              <dd>Cure, Shell</dd>
+            </dl>
+          </div>
+        </div>
+        <h3>Why this works</h3>
+        <ul>
+          <li>Siren charms people. Leah protects Fina from that, and the two Monk's Prayer Beads protect Rain and Lasswell. Now nobody can be charmed.</li>
+          <li>Rain and Lasswell both have a Lightning attack, which is what Siren is weak to.</li>
+          <li>Sakura-Fubuki has the most attack (43), so it goes with Cloud. The Iwakirimaru has more magic and MP, so use it with Tronn.</li>
+        </ul>
+        <h3>Enemies</h3>
+        <p>
+          Level 9 to 11: Abtu, Aqua Elemental, Sahagin, Green Slime, Mage and Shark. Use Libra to see what
+          they are weak to.
+        </p>
+      </section>
+      <section class="p" data-t="Boss">
+        <h2>Boss: Siren</h2>
+        <dl>
+          <div><dt>Weak to</dt><dd>Lightning</dd></div>
+          <div><dt>Resists</dt><dd>Water</dd></div>
+          <div><dt>Level</dt><dd>11</dd></div>
+          <div><dt>HP</dt><dd>20,000</dd></div>
+          <div><dt>Drops</dt><dd>Magicite Shard</dd></div>
+        </dl>
+        <p>Siren has 12,000 HP on Casual and 32,000 on Expert. After the fight Siren joins you as an Esper.</p>
+        <table class="plan">
+          <tr>
+            <th>Rain</th>
+            <td>Thunder Blade from the Warrior of Light every turn.</td>
+          </tr>
+          <tr>
+            <th>Lasswell</th>
+            <td>Thunder Surge from Cloud every turn.</td>
+          </tr>
+          <tr>
+            <th>Fina</th>
+            <td>Heals. Keep everyone's HP high.</td>
+          </tr>
+          <tr>
+            <th>Charm</th>
+            <td>
+              Allure charms people. Fina is safe with Leah on, because Leah stops Charm. Give the two Monk's
+              Prayer Beads to Rain and Lasswell. One pair is from Chloe in Felicitas, the other is
+              <span class="n">6</span> in this tower.
+            </td>
+          </tr>
+          <tr>
+            <th>El Ni&ntilde;o</th>
+            <td>Water on everyone, 255 to 465 damage each on Normal. Heal the whole party right after it.</td>
+          </tr>
+        </table>
+        <h3>Dialogue choice</h3>
+        <p>
+          Fina gets a bonus from your answer after the fight. Take the MP. Leah's whole mastery only gives MP +20, so
+          10 is a lot, and it means more heals.
+        </p>
+        <table class="say">
+          <tr class="best">
+            <td><b>Pick this</b> "Right, we'll need to rely on your strength now more than ever"</td>
+            <td>MP +10</td>
+          </tr>
+          <tr>
+            <td>"...not everything in fighting is about being on the offense"</td>
+            <td>Stamina +3</td>
+          </tr>
+          <tr>
+            <td>"Don't sell yourself short"</td>
+            <td>Spirit +3</td>
+          </tr>
+        </table>
+        <p>Now go back to <a href="#grandport">Grandport</a>. There is more to do there before you take the ship.</p>
+      </section>
+    </main>
+
+    <main data-v="weapons" class="ref">
+      <section class="p" data-t="Notes">
+        <h2>What to wear, step by step</h2>
+        <p>What to change each time you get something new. Everyone wears one Vision, one weapon, one armor and two extras. The Gear part of each area has the full list.</p>
+        <table class="plan">
+          <tr>
+            <th>Earth Shrine</th>
+            <td>Nodachi on Lasswell. Bulletproof Vest on Rain.</td>
+          </tr>
+          <tr>
+            <th>Mitra</th>
+            <td>Buy the Bronze Sword and two Bronze Chestplates. Leah on Rain, Tronn on Lasswell.</td>
+          </tr>
+          <tr>
+            <th>Road</th>
+            <td>Idaten's Shoes on Lasswell.</td>
+          </tr>
+          <tr>
+            <th>Castle</th>
+            <td>Black Garb on Lasswell.</td>
+          </tr>
+          <tr>
+            <th>Fina joins</th>
+            <td>Move Leah to her.</td>
+          </tr>
+          <tr>
+            <th>Desert</th>
+            <td>Warrior of Light on Rain. After Kol, the Floral Arc on Fina.</td>
+          </tr>
+          <tr>
+            <th>Kol</th>
+            <td>Flamberge on Rain. He keeps it for the rest of the chapter.</td>
+          </tr>
+          <tr>
+            <th>Grandport</th>
+            <td>Buy the Surcoat for Rain and the Spirit Veil for Fina. Get Cloud for Lasswell. Then hand in your first 3
+              Tablet Shards and put the Vitality Charm (HP +120) on Fina. Mage's Glasses (MP +15) go in her other slot.</td>
+          </tr>
+          <tr>
+            <th>Felicitas</th>
+            <td>Monk's Prayer Beads from Chloe. Get Terra on the island.</td>
+          </tr>
+          <tr>
+            <th>After Kolobos</th>
+            <td>Iwakirimaru on Lasswell, from The Weight of Mercy.</td>
+          </tr>
+          <tr>
+            <th>Siren's Tower</th>
+            <td>Second Monk's Prayer Beads. Sakura-Fubuki on Lasswell.</td>
+          </tr>
+          <tr>
+            <th>12 Tablet Shards</th>
+            <td>Earrings and the Stagger Ring. The ring gives 10% more stagger power. Put it on Lasswell in place of the Prayer Beads.</td>
+          </tr>
+        </table>
+        <h3>How Visions work</h3>
+        <p>
+          Each person wears one Vision. Its skills only work while it's on. You win Mastery Points in battle, and
+          what you learn stays with that person. You can use it with another Vision later, but it costs AP.
+        </p>
+        <h3>Who gets which</h3>
+        <table class="plan">
+          <tr>
+            <th>Leah</th>
+            <td>
+              <b>Fina.</b> From Mitra. Cure, Shell, Banish, 30% stronger healing, and no Charm. On Rain until Fina
+              joins. Learn rank 3 (healing +10%).
+            </td>
+          </tr>
+          <tr>
+            <th>Tronn</th>
+            <td>
+              <b>Lasswell.</b> From Mitra. Fire, Blizzard, Thunder and 30% more stagger power. Learn rank 1 (MP back
+              when you stagger), then rank 3 (fills the Limit Burst).
+            </td>
+          </tr>
+          <tr>
+            <th>Warrior of Light</th>
+            <td>
+              <b>Rain.</b> Sanctum north-west of Kol. Thunder Blade, Cure, Protect and more defense. Learn rank 3
+              first. That is Multi-Cover, and Rain takes the hits for everyone.
+            </td>
+          </tr>
+          <tr>
+            <th>Cloud</th>
+            <td>
+              <b>Lasswell.</b> Sanctum north of Grandport. Thunder Surge, Water Surge and more critical hits. Learn
+              rank 1 (MP back on a critical), then rank 3 (Deathblow, always a critical when it hits).
+            </td>
+          </tr>
+          <tr>
+            <th>Terra</th>
+            <td>
+              <b>Fina, sometimes.</b> Sanctum in the south-west of Felicitas Island. Fire, Blizzard, Water and 30% more
+              magic attack. Good for easy fights. Her Water is also safe on the Antlion, who hits back at physical attacks. Learn rank 3 (Magic Boost).
+            </td>
+          </tr>
+        </table>
+        <h3>Best team by the end of Chapter 1</h3>
+        <ul>
+          <li>Rain with the Warrior of Light covers the others and casts Protect.</li>
+          <li>Lasswell with Cloud does the damage. Change to Tronn when a boss is weak to Fire or Ice.</li>
+          <li>Fina with Leah heals. She can also hit with Light.</li>
+          <li>Lasswell staggers, he gets an extra action, and everyone hits harder until it wears off.</li>
+        </ul>
+        <h3>Mastery ranks</h3>
+        <p>Points you need in total: rank 1 is 10, rank 2 is 35, rank 3 is 95, rank 4 is 195 and rank 5 is 395.</p>
+        <p>
+          Get everyone to rank 3 of their main Vision first. It's cheap and most of the good early skills are there.
+        </p>
+        <h3>Awakening</h3>
+        <p>
+          It opens in Grandport after Siren. The first awakening of a Vision costs one Magicite Shard. You can have 7
+          by the end of Chapter 1, so all five Visions get one and you keep 2 for Chapter 2.
+        </p>
+        <table class="plan">
+          <tr>
+            <th>1. Leah</th>
+            <td>Cura, Esuna and Shellga. The biggest help for the whole team.</td>
+          </tr>
+          <tr>
+            <th>2. Cloud</th>
+            <td>Braver and 20% more stagger power.</td>
+          </tr>
+          <tr>
+            <th>3. Warrior of Light</th>
+            <td>Cura and Protectga. Do this before the Antlion.</td>
+          </tr>
+          <tr>
+            <th>4. Tronn</th>
+            <td>Fira, Blizzara and Thundara.</td>
+          </tr>
+          <tr>
+            <th>5. Terra</th>
+            <td>Watera, Fira and Blizzara.</td>
+          </tr>
+        </table>
+        <h3>Where the 7 Magicite Shards are</h3>
+        <ul>
+          <li>Secrets Unearthed, the sub quest in <a href="#felicitas">Felicitas</a>.</li>
+          <li>A chest in <a href="#siren">Siren's Tower</a>, and one from Siren.</li>
+          <li>The scene in <a href="#grandport">Grandport</a> after Siren.</li>
+          <li>Rear Support, Ahoy!, the sub quest in Grandport after that.</li>
+          <li>The Marauder, the optional boss in the <a href="#desert">desert</a>.</li>
+          <li>9 <a href="#shards">Tablet Shards</a> at the Oblivion Palace.</li>
+        </ul>
+      </section>
+      <section class="p" data-t="Gear">
+        <h2>Weapons and armor</h2>
+        <p>The first number is attack, the second is magic attack. The shaded ones are the ones to use.</p>
+        <h3>Rain</h3>
+        <table class="arms">
+          <tr>
+            <th>Weapon</th>
+            <th>Attack</th>
+            <th>Where</th>
+          </tr>
+          <tr>
+            <td>Crimson Saber</td>
+            <td>21 / 9</td>
+            <td>You start with it</td>
+          </tr>
+          <tr class="best">
+            <td>Bronze Sword</td>
+            <td>28 / 13</td>
+            <td>Mitra, 350</td>
+          </tr>
+          <tr>
+            <td>Longsword</td>
+            <td>32 / 15</td>
+            <td>Felicitas, 650. Skip it</td>
+          </tr>
+          <tr>
+            <td>Claymore</td>
+            <td>39 / 18</td>
+            <td>Grandport, 1,400. Skip it</td>
+          </tr>
+          <tr class="best">
+            <td>Flamberge</td>
+            <td>41 / 19, HP +140</td>
+            <td>Dream of an Idealist</td>
+          </tr>
+        </table>
+        <h3>Lasswell</h3>
+        <table class="arms">
+          <tr>
+            <th>Weapon</th>
+            <th>Attack</th>
+            <th>Where</th>
+          </tr>
+          <tr>
+            <td>Shiden</td>
+            <td>16 / 12</td>
+            <td>You start with it</td>
+          </tr>
+          <tr class="best">
+            <td>Nodachi</td>
+            <td>21 / 20</td>
+            <td>Earth Shrine</td>
+          </tr>
+          <tr>
+            <td>Uchigatana</td>
+            <td>24 / 17</td>
+            <td>Mitra, 350. Skip it</td>
+          </tr>
+          <tr>
+            <td>Dodanuki</td>
+            <td>28 / 21</td>
+            <td>Felicitas, 700. Only with spare Gil</td>
+          </tr>
+          <tr>
+            <td>Kogarasumaru</td>
+            <td>34 / 25</td>
+            <td>Grandport, 1,500. Skip it</td>
+          </tr>
+          <tr class="best">
+            <td>Iwakirimaru</td>
+            <td>37 / 27, MP +20</td>
+            <td>The Weight of Mercy</td>
+          </tr>
+          <tr class="best">
+            <td>Sakura-Fubuki</td>
+            <td>43 / 22</td>
+            <td>Siren's Tower</td>
+          </tr>
+        </table>
+        <h3>Fina</h3>
+        <table class="arms">
+          <tr>
+            <th>Weapon</th>
+            <th>Attack</th>
+            <th>Where</th>
+          </tr>
+          <tr class="best">
+            <td>Floral Arc</td>
+            <td>22 / 18, Sanctity 32</td>
+            <td>Desert, south-east</td>
+          </tr>
+          <tr>
+            <td>Shortbow</td>
+            <td>26 / 21, Sanctity 27</td>
+            <td>Felicitas, 600. Skip it</td>
+          </tr>
+          <tr>
+            <td>Crescent Bow</td>
+            <td>33 / 27, Sanctity 20</td>
+            <td>Grandport, 1,600. Only if she attacks a lot</td>
+          </tr>
+        </table>
+        <h3>Armor worth having</h3>
+        <table>
+          <tr>
+            <th>Armor</th>
+            <th>Def. / magic def.</th>
+            <th>Where</th>
+          </tr>
+          <tr>
+            <td>Bronze Chestplate</td>
+            <td>24 / 22</td>
+            <td>Mitra, 300</td>
+          </tr>
+          <tr>
+            <td>Black Garb</td>
+            <td>26 / 23, Speed +8</td>
+            <td>Castle</td>
+          </tr>
+          <tr>
+            <td>Surcoat</td>
+            <td>42 / 36, HP +80</td>
+            <td>Grandport, 980</td>
+          </tr>
+          <tr>
+            <td>Spirit Veil</td>
+            <td>32 / 46, Sanctity 13</td>
+            <td>Grandport, 750</td>
+          </tr>
+        </table>
+      </section>
+    </main>
+
+    <main data-v="shards" class="ref">
+      <section class="p" data-t="Notes">
+        <h2>Tablet Shards</h2>
+        <p>
+          There are 99 in the game and 12 in Chapter 1. They lie on the ground with a gold sparkle, never in a chest.
+          Get all 12 before you talk to the captain in Grandport. The game doesn't number them, so this is just the order you meet them in.
+        </p>
+        <table class="plan">
+          <tr>
+            <th>1</th>
+            <td><a href="#grandshelt">Grandshelt</a>: the shop square, below the stairs by the inn.</td>
+          </tr>
+          <tr>
+            <th>2</th>
+            <td><a href="#kol">Kol</a>: in the pond in the south-west, on the left side.</td>
+          </tr>
+          <tr>
+            <th>3</th>
+            <td><a href="#grandport">Grandport</a>: the big tree west of the weapon and armor shop.</td>
+          </tr>
+          <tr>
+            <th>4</th>
+            <td><a href="#grandport">Grandport</a>: the south pier, by three barrels.</td>
+          </tr>
+          <tr>
+            <th>5</th>
+            <td><a href="#desert">Cavern of Swords</a>: by a stalagmite at the end of the path.</td>
+          </tr>
+          <tr>
+            <th>6</th>
+            <td><a href="#felicitas">Felicitas</a>: the secret path in the north-west, up the ladder, then left.</td>
+          </tr>
+          <tr>
+            <th>7</th>
+            <td><a href="#felicitas">Felicitas</a>: right of the item shop.</td>
+          </tr>
+          <tr>
+            <th>8</th>
+            <td><a href="#kolobos">Kolobos Ruins</a>: behind the green tanks, at the foot of the stairs.</td>
+          </tr>
+          <tr>
+            <th>9</th>
+            <td><a href="#kolobos">Kolobos Ruins</a>: behind the fallen column at the top of the ladder, after the bridge breaks.</td>
+          </tr>
+          <tr>
+            <th>10</th>
+            <td><a href="#siren">Siren's Tower</a>: first hall, by the torch above the right stairs.</td>
+          </tr>
+          <tr>
+            <th>11</th>
+            <td><a href="#siren">Siren's Tower</a>: top of the stairs, dead end to the east.</td>
+          </tr>
+          <tr>
+            <th>12</th>
+            <td><a href="#siren">Siren's Tower</a>: on the raised block after Gilgamesh.</td>
+          </tr>
+        </table>
+        <h3>Where to hand them in</h3>
+        <p>
+          The Oblivion Palace, south-west of Kol. Talk to the Enigmatic Princess. Go once with your first 3 for
+          the Vitality Charm, and again with all 12 before you take the ship.
+        </p>
+        <table>
+          <tr>
+            <th>Shards</th>
+            <th>Reward</th>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Vitality Charm, HP +120</td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td>Earrings</td>
+          </tr>
+          <tr>
+            <td>9</td>
+            <td>Magicite Shard</td>
+          </tr>
+          <tr>
+            <td>12</td>
+            <td>Stagger Ring, stagger power +10%</td>
+          </tr>
+          <tr>
+            <td>16, later</td>
+            <td>Dreadwing Mallet</td>
+          </tr>
+          <tr>
+            <td>20, later</td>
+            <td>Compound Bow</td>
+          </tr>
+          <tr>
+            <td>24, later</td>
+            <td>Magicite Shard</td>
+          </tr>
+          <tr>
+            <td>28, later</td>
+            <td>Astral Jacket</td>
+          </tr>
+        </table>
+      </section>
+    </main>
+
+    <main data-v="tips" class="ref">
+      <section class="p" data-t="Notes">
+        <h2>Tips and tricks</h2>
+        <h3>In battle</h3>
+        <ul>
+          <li>Hit weaknesses. They fill the stagger gauge fastest. A staggered enemy loses its turn and takes more damage.</li>
+          <li>Whoever staggers an enemy gets an extra action. Stagger all of them in one turn and everyone gets one, plus a Resonance attack.</li>
+          <li>Red glow and a "!" means a big attack is coming. Stagger that enemy or Defend.</li>
+          <li>Libra costs 1 MP and shows HP, weaknesses and drops. Leah and Cloud have it.</li>
+          <li>Don't stagger weak enemies that die in two hits anyway.</li>
+          <li>You can make battles faster with the speed setting.</li>
+          <li>If you lose, Retry starts the fight again from the beginning. Items you used stay used.</li>
+        </ul>
+        <h3>Better rewards</h3>
+        <table class="plan">
+          <tr>
+            <th>More EXP</th>
+            <td>Win without anyone getting hurt.</td>
+          </tr>
+          <tr>
+            <th>More Gil</th>
+            <td>Keep hitting in the bonus action after the last enemy falls.</td>
+          </tr>
+          <tr>
+            <th>More Mastery Points</th>
+            <td>Finish the last enemy while it's staggered.</td>
+          </tr>
+        </table>
+        <h3>Saving and healing</h3>
+        <ul>
+          <li>You can save anywhere on the world map. In towns and dungeons, use the pink save points.</li>
+          <li>A Tent at a save point heals everyone fully and brings back anyone who is down. Always keep one for a boss.</li>
+          <li>In big dungeons the save points can teleport you to the entrance and back.</li>
+          <li>Undead enemies are hurt by Potions and Phoenix Downs. Hell's Rider is the exception: Potions heal him.</li>
+        </ul>
+        <h3>Don't miss these</h3>
+        <ul>
+          <li>The Black Garb in <a href="#castle">Grandshelt Castle</a>. The castle closes until Chapter 4.</li>
+          <li>The Citrine Pot in <a href="#siren">Siren's Tower</a>. You get one try and need one Ether.</li>
+          <li>The dialogue choices at the Earth Shrine and after Siren. The bonus is permanent.</li>
+        </ul>
+        <h3>Keep or sell</h3>
+        <table class="plan">
+          <tr>
+            <th>Keep</th>
+            <td>Ethers. No shop in Chapter 1 sells them. Also all Magicite Shards until you can awaken Leah.</td>
+          </tr>
+          <tr>
+            <th>Sell</th>
+            <td>Extra Knives of Blind (250) and Knives of Poison (120), when you need Gil.</td>
+          </tr>
+          <tr>
+            <th>Buy</th>
+            <td>Tents first, then armor. Most good weapons are found or come from sub quests.</td>
+          </tr>
+        </table>
+        <h3>Other</h3>
+        <ul>
+          <li>Always wear a Vision. Without one you win no Mastery Points.</li>
+          <li>You can change the difficulty at any time in the options. Expert gives more Mastery Points but enemies are stronger.</li>
+          <li>The ring around the mini-map turns red right before a random battle. Chocobos don't stop random battles.</li>
+          <li>Walk up to Siren's Tower and Marauder Cave early. Then you can Fast Travel there later.</li>
+          <li>Do sub quests when they show up. Their weapons are better than the shop ones, but only for a while.</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="js/draw.js"></script>
+    <script src="js/maps/chapter-1-part-1.js"></script>
+    <script src="js/maps/chapter-1-part-2.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
