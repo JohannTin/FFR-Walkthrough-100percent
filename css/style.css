@@ -278,6 +278,12 @@ dd {
   gap: 14px 22px;
   margin: 0 0 14px;
 }
+/* four people: two by two */
+@media (min-width: 700px) {
+  .kit:has(> :nth-child(4):last-child) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
 .kit h3 {
   margin: 0 0 4px;
 }
