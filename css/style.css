@@ -12,7 +12,8 @@
   --red: #c4281c;
   --blue: #1372ad;
   --pink: #b3246f;
-  --h: calc(100vh - 52px);
+  --header-height: 52px;
+  --h: calc(100vh - var(--header-height));
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
@@ -40,7 +41,7 @@
 }
 @supports (height: 100dvh) {
   :root {
-    --h: calc(100dvh - 52px);
+    --h: calc(100dvh - var(--header-height));
   }
 }
 * {
@@ -70,7 +71,7 @@ header {
   position: sticky;
   top: 0;
   z-index: 5;
-  height: 52px;
+  height: var(--header-height);
   background: var(--bar);
   display: flex;
   gap: 8px;
@@ -109,7 +110,122 @@ select {
 }
 #prev,
 #next {
+  flex: 0 0 44px;
+  background: var(--btn);
+  border-radius: 8px;
+  font-size: 28px;
+  line-height: 1;
+  padding: 0 0 4px;
+}
+#find {
+  flex: 0 0 44px;
+  background: var(--btn);
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+}
+.search-icon {
+  width: 16px;
+  height: 16px;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  position: relative;
+  margin: -3px 3px 0 0;
+}
+.search-icon::after {
+  content: "";
+  position: absolute;
+  width: 8px;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+  top: 11px;
+  left: 10px;
+  transform: rotate(45deg);
+  transform-origin: left center;
+}
+#guide-search {
+  margin: 10px auto auto;
+  width: min(540px, calc(100% - 20px));
+  max-width: none;
+  max-height: min(680px, calc(100% - 20px));
+  padding: 14px;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  color: var(--ink);
+  background: var(--bg);
+}
+#guide-search[open] {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+#guide-search::backdrop {
+  background: rgb(0 0 0 / 65%);
+}
+.search-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.search-heading h2 {
+  margin: 0;
+}
+.search-heading button {
+  color: var(--ink);
+  background: var(--th);
+  border-radius: 8px;
+}
+#search-query {
+  flex: none;
+  width: 100%;
+  height: 44px;
+  padding: 0 10px;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--ink);
+  font: inherit;
+}
+#search-status {
+  margin: 0;
+  color: var(--dim);
+  font-size: 14px;
+}
+#search-status:empty,
+#search-results:empty {
   display: none;
+}
+#search-results {
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.search-result {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 44px;
+  padding: 10px;
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.search-result:hover,
+.search-result:focus-visible,
+#resume-area {
+  background: var(--th);
+}
+.search-result[hidden] {
+  display: none;
+}
+.search-result span {
+  display: block;
+  margin-top: 4px;
+  color: var(--dim);
+  font-size: 13px;
+  font-weight: normal;
 }
 /* one strip of buttons, the open page is the white one */
 #tabs {
@@ -138,7 +254,7 @@ main[hidden] {
 }
 .map,
 .p {
-  scroll-margin-top: 52px;
+  scroll-margin-top: var(--header-height);
 }
 .p {
   padding: 18px max(14px, calc((100vw - 620px) / 2)) 22px;
@@ -150,14 +266,36 @@ main[hidden] {
 .p:last-child {
   min-height: var(--h);
 }
-.on {
-  display: block;
+.area-nav {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
   width: 100%;
   max-width: 68ch;
   margin-top: 20px;
+}
+.area-nav button {
+  height: auto;
+  min-height: 52px;
+  padding: 9px 12px;
   background: var(--th);
-  color: var(--ink);
+  color: var(--dim);
   border-radius: 8px;
+  text-align: left;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.area-nav button:last-child {
+  text-align: right;
+}
+.area-nav button:disabled {
+  opacity: 0.55;
+}
+.area-nav strong {
+  display: block;
+  margin-top: 4px;
+  color: var(--ink);
+  font-size: 15px;
 }
 h2 {
   font-size: 22px;
@@ -205,6 +343,9 @@ li[data-n]::before {
   color: #161616;
   font: bold 14px/22px Arial, Helvetica, sans-serif;
   text-align: center;
+}
+li[data-n*=","] {
+  padding-left: 62px;
 }
 li[data-n]::before {
   content: attr(data-n);
@@ -359,6 +500,31 @@ svg .no {
 .done .ic {
   opacity: 0.4;
 }
+.pin > rect {
+  pointer-events: none;
+}
+.hit {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.area-name {
+  color: var(--dim);
+  font-size: 14px;
+  margin: 0 0 4px;
+}
+/* where a search result took you */
+.p .found {
+  background: var(--th);
+  scroll-margin-top: calc(var(--header-height) + 12px);
+}
+.found:not(.pin):focus {
+  outline: none;
+}
+.pin.found > rect {
+  fill: #5b9bf033;
+  stroke: #8dcaff;
+  stroke-width: 4px;
+}
 :focus-visible {
   outline: 3px solid #5b9bf0;
   outline-offset: -3px;
@@ -383,6 +549,20 @@ svg .no {
     font-size: 24px;
   }
 }
+/* Keep the area name and all four controls readable on narrow screens. */
+@media (max-width: 549px) {
+  :root {
+    --header-height: 100px;
+  }
+  header {
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr) 44px 44px;
+  }
+  #tabs {
+    grid-column: 1 / -1;
+    grid-auto-columns: 1fr;
+  }
+}
 /* phone held sideways: keep the map big enough to read */
 @media (max-height: 480px) {
   .map {
@@ -390,6 +570,9 @@ svg .no {
   }
 }
 @media (min-width: 700px) {
+  .area-name {
+    display: none;
+  }
   /* previous, area and next sit together as one control */
   header {
     gap: 1px;
@@ -401,12 +584,7 @@ svg .no {
   }
   #prev,
   #next {
-    display: block;
-    background: var(--btn);
-    width: 48px;
-    font-size: 28px;
-    line-height: 1;
-    padding: 0 0 4px;
+    flex-basis: 48px;
   }
   #prev {
     border-radius: 8px 0 0 8px;
@@ -414,8 +592,11 @@ svg .no {
   #next {
     border-radius: 0 8px 8px 0;
   }
+  #find {
+    margin-left: 8px;
+  }
   #tabs {
-    margin-left: 14px;
+    margin-left: 8px;
     grid-auto-columns: 76px;
   }
   #tabs button {
@@ -432,7 +613,7 @@ svg .no {
     grid-column: 2;
     grid-row: 1 / span 3;
     position: sticky;
-    top: 52px;
+    top: var(--header-height);
     align-self: start;
     height: var(--h);
   }

@@ -164,3 +164,9 @@ What the Earrings do, Fina's first bow, desert and tower enemy weaknesses, exact
 - Aileen forges one weapon in Chapter 6 for 1 Adamantite.
 - Ancient Greatsword: Colosseum Fledgling Battle 3, from Chapter 4. It becomes Ragnarok in the Chamber of Arms.
 - Ancient Katana: chest in the Crystal Tower, Chapter 8, by the Middle Reach save point. It becomes Sasuke's Blade.
+
+## From the December 30 audit
+
+- The Citrine Pot in Siren's Tower is no longer pink. The tower stays on Fast Travel. No guide says what happens to the pot itself.
+- The game data lists a Premium Card in Grandshelt's main square (20% off in shops). No walkthrough mentions it. Look for it in the game.
+- The Imposter Soldier is in the first or the second area of Kolobos Ruins. The guides disagree.

@@ -4,7 +4,8 @@ const got = {};
 for (const k in L) {
   got[k] = [];
   try {
-    got[k] = JSON.parse(localStorage.getItem("ffr-" + k) || "[]");
+    const saved = JSON.parse(localStorage.getItem("ffr-" + k));
+    if (Array.isArray(saved)) got[k] = saved;
   } catch (e) {}
 }
 const icon = (t, x, y) =>
@@ -22,6 +23,17 @@ const words = (c, x, y, a, t) =>
 // The gold number on a chest or boss. The same gold marks the numbers in the notes.
 const badge = (x, y, n, z = 1) =>
   `<g transform="translate(${x} ${y})scale(${z})"><circle r="14" fill="${n == "✓" ? "#6fbf5a" : "#f3cb62"}" stroke="#161616" stroke-width="3"/><text class="n" y="7" text-anchor="middle">${n}</text></g>`;
+// A tap area of up to 90 units (44px on a phone), smaller where the next stop is close.
+const hits = (s) => {
+  const stops = [...L[s.list].map(([, x, y]) => [x, y]), ...s.mark];
+  return L[s.list]
+    .map(([, x, y], i) => {
+      const near = Math.min(...stops.map(([X, Y], k) => (k == i ? 90 : Math.max(Math.abs(X - x), Math.abs(Y - y))))),
+        w = Math.max(near, 40);
+      return `<rect class="hit" data-k="${s.list}:${i}" x="${x - w / 2}" y="${y - w / 2}" width="${w}" height="${w}" fill="transparent"/>`;
+    })
+    .join("");
+};
 const pins = (s) =>
   L[s.list]
     .map(([n, x, y, , t, f], i) => {
@@ -30,7 +42,7 @@ const pins = (s) =>
         num = s.o ? s.o[i] : i + 1,
         [first, ...rest] = s.lab[i][3],
         own = s.num?.includes(i) ? `<tspan class="no">${num}</tspan> ` : "";
-      return `<g class="pin${d ? " done" : ""}${f ? " gone" : ""}" role="checkbox" tabindex="0" aria-checked="${d}" aria-label="${num}. ${n}" data-k="${s.list}:${i}"><rect x="${x - 26 * z}" y="${y - 26 * z}" width="${52 * z}" height="${48 * z}" fill="transparent"/><g transform="translate(${x} ${y})scale(${z})translate(${-x} ${-y})"><g class="ic">${icon(t, x, y)}</g></g>${badge(x + 11 * z, y - 14 * z, d ? "✓" : num, s.bz)}${words("a", ...s.lab[i].slice(0, 3), [own + first, ...rest])}</g>`;
+      return `<g class="pin${d ? " done" : ""}${f ? " gone" : ""}" role="checkbox" tabindex="0" aria-checked="${d}" aria-label="${num}. ${n}" data-k="${s.list}:${i}" data-stop="${num}"><rect x="${x - 26 * z}" y="${y - 26 * z}" width="${52 * z}" height="${48 * z}" rx="6" fill="transparent"/><g transform="translate(${x} ${y})scale(${z})translate(${-x} ${-y})"><g class="ic">${icon(t, x, y)}</g></g>${badge(x + 11 * z, y - 14 * z, d ? "✓" : num, s.bz)}${words("a", ...s.lab[i].slice(0, 3), [own + first, ...rest])}</g>`;
     })
     .join("");
 const line = (p, w, c) => {
@@ -52,12 +64,13 @@ const line = (p, w, c) => {
 const draw = () => {
   document.querySelectorAll("[data-o]").forEach((o) => {
     const s = S[o.dataset.o];
-    o.innerHTML = `<svg viewBox="${s.v.join(" ")}" role="group" aria-label="Route map. Each numbered pickup can be ticked off.">${s.base()}${s.side.map((r) => line(r, 6, BLUE)).join("")}${s.all.map((r) => line(r, 7.5, RED)).join("")}${s.fix ? `<path d="${s.fix}" fill="none" stroke="${RED}" stroke-width="7.5" stroke-linejoin="round"/>` : ""}${s.sub.map(([x, y, t, a]) => words("b", x, y, a, [t])).join("")}${s.mark.map(([x, y, n, lx, ly, a, t]) => badge(x, y, n, s.bz) + words("a", lx, ly, a, [t])).join("")}${pins(s)}</svg>`;
+    o.innerHTML = `<svg viewBox="${s.v.join(" ")}" role="group" aria-label="Route map. Each numbered pickup can be ticked off.">${s.base()}${s.side.map((r) => line(r, 6, BLUE)).join("")}${s.all.map((r) => line(r, 7.5, RED)).join("")}${s.fix ? `<path d="${s.fix}" fill="none" stroke="${RED}" stroke-width="7.5" stroke-linejoin="round"/>` : ""}${s.sub.map(([x, y, t, a]) => words("b", x, y, a, [t])).join("")}${s.mark.map(([x, y, n, lx, ly, a, t]) => badge(x, y, n, s.bz) + words("a", lx, ly, a, [t])).join("")}${hits(s)}${pins(s)}</svg>`;
   });
 };
 const tick = (e) => {
-  const p = e.target.closest?.("[data-k]");
-  if (!p) return;
+  const at = e.target.closest?.(".pin, .hit");
+  if (!at) return;
+  const p = at.closest("svg").querySelector(`.pin[data-k="${at.dataset.k}"]`);
   if (e.type == "keydown") {
     if (e.key != " " && e.key != "Enter") return;
     e.preventDefault();
@@ -69,8 +82,11 @@ const tick = (e) => {
   try {
     localStorage.setItem("ffr-" + k, JSON.stringify(got[k]));
   } catch (x) {}
-  draw();
-  if (e.type == "keydown") document.querySelector(`[data-k="${k}:${i}"]`).focus({ preventScroll: true });
+  p.classList.toggle("done", !on);
+  p.setAttribute("aria-checked", String(!on));
+  const number = p.querySelector(".n");
+  number.textContent = on ? p.dataset.stop : "✓";
+  number.previousElementSibling.setAttribute("fill", on ? "#f3cb62" : "#6fbf5a");
 };
 document.addEventListener("click", tick);
 document.addEventListener("keydown", tick);
@@ -96,23 +112,43 @@ const mark = () => {
   tabs.forEach((b) => (b == now ? b.setAttribute("aria-current", "true") : b.removeAttribute("aria-current")));
 };
 tabs.forEach((b) => (b.onclick = () => part(b.textContent).scrollIntoView()));
-// The last section of each area ends with a button to the next area. Look-up pages have no map and no button.
-views.slice(1).forEach((v, i) => {
-  if (v.classList.contains("ref")) return;
-  const b = document.createElement("button");
-  b.className = "on";
-  b.textContent = "Next: " + sel.options[i + 1].text;
-  b.onclick = () => go(i + 1);
-  views[i].lastElementChild.append(b);
+// Put both directions at the end of each map page, including on phones.
+views.forEach((view, i) => {
+  if (view.classList.contains("ref")) return;
+  // The menu is too narrow for most names on a phone, so the full name is above the notes.
+  const name = document.createElement("p");
+  name.className = "area-name";
+  name.textContent = sel.options[i].parentElement.label + " · " + sel.options[i].text;
+  view.querySelector(".p").prepend(name);
+  const nav = document.createElement("nav");
+  nav.className = "area-nav";
+  nav.setAttribute("aria-label", "Area navigation");
+  for (const [label, target] of [["Previous", i - 1], ["Next", i + 1]]) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = label;
+    button.disabled = !views[target] || views[target].classList.contains("ref");
+    if (!button.disabled) {
+      const destination = document.createElement("strong");
+      destination.textContent = sel.options[target].text;
+      button.append(destination);
+      button.onclick = () => go(target);
+    }
+    nav.append(button);
+  }
+  view.lastElementChild.append(nav);
 });
+const getSavedArea = () => {
+  try {
+    const id = localStorage.getItem("ffr-tab");
+    return views[ids.indexOf(id)]?.querySelector(".map") ? id : null;
+  } catch (e) {
+    return null;
+  }
+};
 const show = () => {
   let h = location.hash.slice(1);
-  if (!ids.includes(h)) {
-    try {
-      h = localStorage.getItem("ffr-tab");
-    } catch (e) {}
-    if (!ids.includes(h)) h = ids[0];
-  }
+  if (!ids.includes(h)) h = getSavedArea() || ids[0];
   const i = ids.indexOf(h);
   views.forEach((v, k) => (v.hidden = k != i));
   sel.value = h;
@@ -124,9 +160,11 @@ const show = () => {
   nx.disabled = i == ids.length - 1;
   pv.onclick = () => go(i - 1);
   nx.onclick = () => go(i + 1);
-  try {
-    localStorage.setItem("ffr-tab", h);
-  } catch (e) {}
+  if (part("Map")) {
+    try {
+      localStorage.setItem("ffr-tab", h);
+    } catch (e) {}
+  }
   // Every area shows the same buttons. The ones without a section are greyed out.
   tabs.forEach((b) => (b.disabled = !part(b.textContent)));
   mark();
@@ -134,8 +172,37 @@ const show = () => {
 sel.onchange = () => go(sel.selectedIndex);
 addEventListener("scroll", mark, { passive: true });
 addEventListener("resize", mark);
-addEventListener("hashchange", () => {
+let nextPin, nextSpot;
+const showFromTop = () => {
+  document.querySelector(".found")?.classList.remove("found");
   show();
   scrollTo({ top: 0, behavior: "instant" });
-});
+  if (nextPin) {
+    const pin = cur().querySelector(`.pin[data-k="${nextPin}"]`);
+    pin?.classList.add("found");
+    pin?.focus({ preventScroll: true });
+    nextPin = undefined;
+  }
+  if (nextSpot) {
+    nextSpot.classList.add("found");
+    nextSpot.tabIndex = -1;
+    nextSpot.scrollIntoView({ behavior: "instant" });
+    nextSpot.focus({ preventScroll: true });
+    nextSpot = undefined;
+  }
+};
+addEventListener("hashchange", showFromTop);
 show();
+initGuideSearch({
+  views,
+  options: sel.options,
+  getSavedArea,
+  getCurrentArea: () => cur().dataset.v,
+  openArea: (id, pin, spot) => {
+    nextPin = pin;
+    nextSpot = spot;
+    if (id === cur().dataset.v) showFromTop();
+    else go(ids.indexOf(id));
+  },
+  pickedUp: (list, index) => got[list].includes(index),
+});

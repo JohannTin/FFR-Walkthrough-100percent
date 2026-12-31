@@ -45,3 +45,4 @@ Optional: Firion, Squall, Tidus, Carbuncle, Rukh, Mindflayer.
 - Chapter 4 starts in Zoldaad. The first area is Mozul Station.
 - Jump rope from Chapter 4: 30, 40 and 60 jumps have bigger prizes.
 - 44 Tablet Shards: Phantom Robe.
+- Alluvion's Prism Cores: one guide saw two each time, the game data says three, then five below half HP.

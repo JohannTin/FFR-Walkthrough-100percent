@@ -416,7 +416,7 @@ const S = {
     ],
     lab: {
       0: [396, 268, "middle", ["Antidote", "Herb x2"]],
-      1: [628, 196, "start", ["Potion", "x2"]],
+      1: [636, 196, "start", ["Potion", "x2"]],
       2: [626, 332, "start", ["Tent"]],
       3: [364, 482, "start", ["Mist Potion"]],
       4: [454, 632, "start", ["Ether"]],
